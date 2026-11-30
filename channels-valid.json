@@ -1,6 +1,6 @@
 {
-  "update": "2026-11-29T07:02:05.519Z",
-  "count": 40,
+  "update": "2026-11-30T07:51:27.562Z",
+  "count": 39,
   "sources": 8,
   "channels": [
     {
@@ -272,13 +272,6 @@
     {
       "name": "BRTV 北京卫视",
       "url": "http://go.bkpcp.top/mg/bjws",
-      "logo": "",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "宁夏卫视",
-      "url": "http://183.207.248.71/gitv/live1/G_NINGXIA/G_NINGXIA",
       "logo": "",
       "group": "卫视台",
       "category": "satellite"
