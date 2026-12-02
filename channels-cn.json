@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-01T15:45:58.911Z",
-  "count": 163,
+  "update": "2026-12-02T21:18:27.005Z",
+  "count": 162,
   "sources": 8,
   "channels": [
     {
@@ -209,13 +209,6 @@
     {
       "name": "CETV2",
       "url": "http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CGTN Global Biz",
-      "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
       "logo": "",
       "group": "央视台",
       "category": "cctv"
