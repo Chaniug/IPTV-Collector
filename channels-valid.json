@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-07T07:45:29.382Z",
-  "count": 53,
+  "update": "2026-12-08T10:44:32.880Z",
+  "count": 54,
   "sources": 8,
   "channels": [
     {
@@ -230,6 +230,13 @@
     {
       "name": "CGTN Spanish",
       "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
+      "logo": "",
+      "group": "央视台",
+      "category": "cctv"
+    },
+    {
+      "name": "CETV-3",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
       "logo": "",
       "group": "央视台",
       "category": "cctv"
