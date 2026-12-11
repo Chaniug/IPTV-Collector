@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-10T14:12:45.500Z",
-  "count": 54,
+  "update": "2026-12-11T14:48:36.018Z",
+  "count": 53,
   "sources": 8,
   "channels": [
     {
@@ -209,13 +209,6 @@
     {
       "name": "CGTN Documentary",
       "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CGTN Spanish",
-      "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
       "logo": "",
       "group": "央视台",
       "category": "cctv"
