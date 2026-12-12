@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-11T14:48:36.018Z",
-  "count": 168,
+  "update": "2026-12-12T14:36:17.567Z",
+  "count": 173,
   "sources": 8,
   "channels": [
     {
@@ -1145,6 +1145,13 @@
       "category": "satellite"
     },
     {
+      "name": "睛彩篮球「移动」",
+      "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989",
+      "logo": "https://iptv.yang-1989.xyz/logo/睛彩篮球.webp",
+      "group": "体育类",
+      "category": "sports"
+    },
+    {
       "name": "五星体育",
       "url": "http://223.110.245.147/ott.js.chinamobile.com/PLTV/3/224/3221226799/index.m3u8",
       "logo": "",
@@ -1175,6 +1182,34 @@
     {
       "name": "江苏体育",
       "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8",
+      "logo": "",
+      "group": "体育类",
+      "category": "sports"
+    },
+    {
+      "name": "百事通体育1",
+      "url": "http://112.25.48.68/live/program/live/hdnba1/4000000/mnf.m3u8",
+      "logo": "",
+      "group": "体育类",
+      "category": "sports"
+    },
+    {
+      "name": "百事通体育2",
+      "url": "http://112.25.48.68/live/program/live/hdnba2/4000000/mnf.m3u8",
+      "logo": "",
+      "group": "体育类",
+      "category": "sports"
+    },
+    {
+      "name": "百事通体育3",
+      "url": "http://112.25.48.68/live/program/live/hdnba3/4000000/mnf.m3u8",
+      "logo": "",
+      "group": "体育类",
+      "category": "sports"
+    },
+    {
+      "name": "百事通体育5",
+      "url": "http://112.25.48.68/live/program/live/hdnba5/4000000/mnf.m3u8",
       "logo": "",
       "group": "体育类",
       "category": "sports"
