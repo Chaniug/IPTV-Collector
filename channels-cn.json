@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-15T19:21:31.458Z",
-  "count": 200,
+  "update": "2026-12-16T11:38:43.756Z",
+  "count": 190,
   "sources": 8,
   "channels": [
     {
@@ -1332,76 +1332,6 @@
       "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
       "group": "电影类",
       "category": "movie"
-    },
-    {
-      "name": "农安新闻综合",
-      "url": "https://stream2.jlntv.cn/naxw/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "吉林市新闻综合",
-      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "四平新闻综合",
-      "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "山东新闻",
-      "url": "http://livealone302.iqilu.com/iqilu/ggpd.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "延边新闻综合",
-      "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "松原新闻综合",
-      "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "江津新闻综合",
-      "url": "http://222.179.155.21:1935/ch1.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "涡阳新闻综合",
-      "url": "http://220.180.110.101:8083/videos/live/36/57/hwEHU4UVQ1Iv5/hwEHU4UVQ1Iv5.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "滨海新闻",
-      "url": "http://60.30.52.41/live/bhtv1/playlist.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "灵台新闻综合",
-      "url": "http://117.156.28.119/270000001111/1110000145/index.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
     }
   ]
 }
