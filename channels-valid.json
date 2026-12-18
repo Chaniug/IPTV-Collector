@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-17T05:35:31.396Z",
-  "count": 54,
+  "update": "2026-12-18T04:59:00.124Z",
+  "count": 55,
   "sources": 8,
   "channels": [
     {
@@ -237,6 +237,13 @@
     {
       "name": "CETV-3",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+      "logo": "",
+      "group": "央视台",
+      "category": "cctv"
+    },
+    {
+      "name": "CGTN",
+      "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
       "logo": "",
       "group": "央视台",
       "category": "cctv"

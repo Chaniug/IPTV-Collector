@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-17T05:35:31.396Z",
-  "count": 189,
+  "update": "2026-12-18T04:59:00.125Z",
+  "count": 190,
   "sources": 8,
   "channels": [
     {
@@ -1322,6 +1322,13 @@
     {
       "name": "恐怖电影「解说」",
       "url": "https://cdn.ttvb.eu.org/huya/23419131",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "止戈电影「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/19863777",
       "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
       "group": "电影类",
       "category": "movie"
