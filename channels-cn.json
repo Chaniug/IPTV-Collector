@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-19T04:53:01.494Z",
-  "count": 185,
+  "update": "2026-12-20T04:41:56.152Z",
+  "count": 180,
   "sources": 8,
   "channels": [
     {
@@ -1259,41 +1259,6 @@
     {
       "name": "江苏影视",
       "url": "http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8",
-      "logo": "",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "江苏影视",
-      "url": "http://183.207.248.71/gitv/live1/G_JSYS/G_JSYS",
-      "logo": "",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "浙江 Ⅰ 绍兴影视",
-      "url": "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8",
-      "logo": "",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "精品电影",
-      "url": "http://183.207.248.71/cntv/live1/jdianying/jdianying",
-      "logo": "",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "西安影视",
-      "url": "http://stream2.xiancity.cn/xatv4/playlist.m3u8",
-      "logo": "",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "高清电影",
-      "url": "http://39.134.19.76/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/index.m3u8",
       "logo": "",
       "group": "电影类",
       "category": "movie"
