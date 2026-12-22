@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-21T05:12:02.461Z",
-  "count": 196,
+  "update": "2026-12-22T06:28:19.439Z",
+  "count": 190,
   "sources": 8,
   "channels": [
     {
@@ -1332,48 +1332,6 @@
       "logo": "",
       "group": "电影类",
       "category": "movie"
-    },
-    {
-      "name": "农安新闻综合",
-      "url": "https://stream2.jlntv.cn/naxw/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "吉林市新闻综合",
-      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "四平新闻综合",
-      "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "山东新闻",
-      "url": "http://livealone302.iqilu.com/iqilu/ggpd.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "延边新闻综合",
-      "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
-      "name": "松原新闻综合",
-      "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
-      "logo": "",
-      "group": "新闻类",
-      "category": "news"
     }
   ]
 }

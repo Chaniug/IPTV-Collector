@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-21T05:12:02.460Z",
-  "count": 55,
+  "update": "2026-12-22T06:28:19.439Z",
+  "count": 53,
   "sources": 8,
   "channels": [
     {
@@ -216,20 +216,6 @@
     {
       "name": "CGTN Spanish",
       "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CCTV-4 America",
-      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CGTN Spanish",
-      "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
       "logo": "",
       "group": "央视台",
       "category": "cctv"
