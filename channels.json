@@ -1,5 +1,5 @@
 {
-  "update": "2026-12-22T06:28:19.437Z",
+  "update": "2026-12-23T05:46:09.645Z",
   "count": 500,
   "sources": 8,
   "channels": [
@@ -258,20 +258,6 @@
     {
       "name": "CGTN Spanish",
       "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CCTV-4 America",
-      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CGTN Spanish",
-      "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
       "logo": "",
       "group": "央视台",
       "category": "cctv"
@@ -1265,13 +1251,6 @@
     },
     {
       "name": "内蒙古卫视",
-      "url": "https://stream1.freetv.fun/1cf80f84a680c69f46ec0c6a4e12f1aaf030e759dec344b551f73ad7a461d57d.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531160914023715_85.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "内蒙古卫视",
       "url": "https://stream1.freetv.fun/5937c41f106069aa00e0158ff96ea8833182da45a0e2314eb2fc65ca0c87bfe0.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531160914023715_85.jpg",
       "group": "卫视台",
@@ -1287,13 +1266,6 @@
     {
       "name": "兵团卫视",
       "url": "https://stream1.freetv.fun/d160169240660908ea829c5fc4430098bff798e046bc6279b6141f44e3af9e32.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128061107039210_54.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "兵团卫视",
-      "url": "https://stream1.freetv.fun/11cd528da0063d7ef3db744cdc208904f48127c954b57c0ddec15afbe9f12dc4.m3u8",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128061107039210_54.png",
       "group": "卫视台",
       "category": "satellite"
@@ -1356,7 +1328,7 @@
     },
     {
       "name": "北京卫视",
-      "url": "https://stream1.freetv.fun/20523fbd8237a4463a089cd568d8b257cc1d11371e477e362a5deb6caed62a32.m3u8",
+      "url": "https://stream1.freetv.fun/1ae3e9d132447cdd8f00945243dae36aa87f698cc2ad0664ed0542b93ce6a1b8.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/10/29/large/20241029101351559578_45.png",
       "group": "卫视台",
       "category": "satellite"
@@ -1378,13 +1350,6 @@
     {
       "name": "吉林卫视",
       "url": "https://stream1.freetv.fun/657b3cc8f2106d0e0b52d0bc7f0e15db544b37b3e86bf5f486f351b9db61fa2e.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/07/28/large/20240728163659540434_96.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "吉林卫视",
-      "url": "https://stream1.freetv.fun/20ec706dec67b36d8bd933921ddc77d953bdbb5db85ceb51b4235469b7fa23b2.ctv",
       "logo": "https://epg.pw/media/images/channel/2024/07/28/large/20240728163659540434_96.png",
       "group": "卫视台",
       "category": "satellite"
@@ -1433,13 +1398,6 @@
     },
     {
       "name": "四川卫视",
-      "url": "https://stream1.freetv.fun/1f6ac7d82233ee734e6065f5c7b52d01bc04dcbbb40447cdd9d9509dc36318d6.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/28/large/20220528220452110808_30.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "四川卫视",
       "url": "https://stream1.freetv.fun/64d9e2da7d8a741bd8a55e13aea54b40aec70dd713c72fbbabad32a89f432cfa.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/28/large/20220528220452110808_30.jpg",
       "group": "卫视台",
@@ -1447,21 +1405,14 @@
     },
     {
       "name": "四川卫视",
-      "url": "https://stream1.freetv.fun/46768cfbdeeb01f45bd96e1b3bab29a780bebd7e3b6c1e5a7eab69cc424751cb.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/28/large/20220528220452110808_30.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "四川卫视",
-      "url": "https://stream1.freetv.fun/5fc01c4dc275d1551552cc7cbf4c149f217b26e22b545014ef59e483c24acab6.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/28/large/20220528220452110808_30.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "四川卫视",
       "url": "https://stream1.freetv.fun/cb9733da669a9efdb2a1cbb184dd9e4a691557f9212a187b8c1fe393c40e051b.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/05/28/large/20220528220452110808_30.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "四川卫视",
+      "url": "https://stream1.freetv.fun/268d818992e683df9e6407f2a4d06a15c647ee0c1db623d8676a2303aa73f349.ctv",
       "logo": "https://epg.pw/media/images/channel/2022/05/28/large/20220528220452110808_30.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1483,20 +1434,6 @@
     {
       "name": "大湾区卫视高清",
       "url": "https://stream1.freetv.fun/fddc800c1b97bed5f28f080504e2559989f2906b771b745a69903512e6250a96.ctv",
-      "logo": "https://epg.pw/media/images/channel/2024/01/14/large/20240114132000365190_44.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "大湾区卫视",
-      "url": "https://stream1.freetv.fun/fe79d7a8485997d43fdd6ce15234c8e9f1c4e4b6d8fc1acbdf2a3b99154b473a.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/01/14/large/20240114132000365190_44.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "大湾区卫视",
-      "url": "https://stream1.freetv.fun/5541653e7ec9b88139ad499c274fd765cae9c0f1a2277deaa6a713cffa1cc7a3.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/01/14/large/20240114132000365190_44.png",
       "group": "卫视台",
       "category": "satellite"
@@ -1552,6 +1489,13 @@
     },
     {
       "name": "安徽卫视",
+      "url": "https://stream1.freetv.fun/fc4ead681b25509581fd30e5d662db17c1273e6fe9169940674d19a965a08e56.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719113027191823_22.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "安徽卫视",
       "url": "https://stream1.freetv.fun/e80e89f8b94c7c24a9ed46bef200944d9a5f034983bba9537577e42cde51b962.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719113027191823_22.jpg",
       "group": "卫视台",
@@ -1566,14 +1510,7 @@
     },
     {
       "name": "安徽卫视",
-      "url": "https://stream1.freetv.fun/05da16d9a29c25a3c7389d02cc81dafcdda207d93176603cbd560ab0075312c6.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719113027191823_22.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "安徽卫视",
-      "url": "https://stream1.freetv.fun/80d1988862ff0162fdab6745b126a3a69d563855cbc5df750cd96b6424ea16a1.m3u8",
+      "url": "https://stream1.freetv.fun/98aef088ca444c3c14722ba4478c7d37c3976d8466516774ab8956b9294ac184.ctv",
       "logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719113027191823_22.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1581,13 +1518,6 @@
     {
       "name": "宁夏卫视",
       "url": "https://stream1.freetv.fun/cc16a0fe49219a8e892e4ac0a89d626d09f0c5af7cd94198648427aca9719943.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531153504056322_25.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "宁夏卫视",
-      "url": "https://stream1.freetv.fun/9e9a0dd5cc6c79080efcaa9b958ea5c261ee2af517560e301ea605e75e264b70.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531153504056322_25.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1636,13 +1566,6 @@
     },
     {
       "name": "山东卫视",
-      "url": "https://stream1.freetv.fun/53b5b4ad16b9c571e61ffc14df9ffe1763d9d862a591691d284a4b01e9012636.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719112946432101_81.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "山东卫视",
       "url": "https://stream1.freetv.fun/bcee79dc516f812b4a6f6f0777dc2054033a9e3103176c3aad56fb8b07334e2d.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719112946432101_81.jpg",
       "group": "卫视台",
@@ -1657,20 +1580,6 @@
     },
     {
       "name": "山西卫视",
-      "url": "https://stream1.freetv.fun/2f538e8c3c3dc60b99799fb3331f5f05b5a9c3c574544b4178a57a7de78f6884.ctv",
-      "logo": "https://epg.pw/media/images/channel/2023/08/04/large/20230804221555254122_47.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "山西卫视",
-      "url": "https://stream1.freetv.fun/8b2e095ac5c86576931623b57a86a754478a617594d841aec69d40df7a3717b6.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/08/04/large/20230804221555254122_47.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "山西卫视",
       "url": "https://stream1.freetv.fun/3120ee081313eeb7a8443e60a2663eeee00f04172681b4f150d2adb3dc07562c.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/08/04/large/20230804221555254122_47.jpg",
       "group": "卫视台",
@@ -1680,34 +1589,6 @@
       "name": "山西卫视",
       "url": "https://stream1.freetv.fun/7cef9c48f74c9090f6c7b99aed794ead227df330da2ecb1eefe5ad5642a28fec.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/08/04/large/20230804221555254122_47.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "山西卫视",
-      "url": "https://stream1.freetv.fun/85dbca6cc8baa7eac22fafd5d5a6d1c20017747e57fdb5df7c7dbdbbc4543b0e.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/08/04/large/20230804221555254122_47.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "山西卫视",
-      "url": "https://stream1.freetv.fun/62585ca065b0e50a8dc91b341acc3323d2f0e3da55c4c42f159731e6e13b2864.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/08/04/large/20230804221555254122_47.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "厦门卫视",
-      "url": "https://stream1.freetv.fun/a927444efa3d55d3d42d4d80fc9dd565caeae93fe0328d6e078367c2120df3d4.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/04/27/large/20220427145557789544_92.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "厦门卫视",
-      "url": "https://stream1.freetv.fun/290a8bca44ad1293b71566925dfbc93eb391e4cc2232939561e1a3fb3bce9bd5.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/04/27/large/20220427145557789544_92.jpg",
       "group": "卫视台",
       "category": "satellite"
     },
@@ -1727,7 +1608,7 @@
     },
     {
       "name": "厦门卫视",
-      "url": "https://stream1.freetv.fun/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee839e1079.m3u8",
+      "url": "https://stream1.freetv.fun/7907de08b866a16994d4f3c7c6379db89306623f33090d7059581f08e3dbd98a.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/04/27/large/20220427145557789544_92.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1736,6 +1617,20 @@
       "name": "厦门卫视",
       "url": "https://stream1.freetv.fun/86d95781f95f131907ab6c6262400dabbd88f042e9d2189c05a04196ae36dc3c.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/04/27/large/20220427145557789544_92.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "广东卫视",
+      "url": "https://stream1.freetv.fun/2420181d7d82f4f34442b51c50418a4c48f84dae974cf7bd766d885a19bcdfc5.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2024/01/11/large/20240111225144968877_94.png",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "广东卫视",
+      "url": "https://stream1.freetv.fun/d99ebf6380ce5401b8b49d60a1ad48958939ea0748012600f594812f43daf187.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2024/01/11/large/20240111225144968877_94.png",
       "group": "卫视台",
       "category": "satellite"
     },
@@ -1755,21 +1650,7 @@
     },
     {
       "name": "广东卫视",
-      "url": "https://stream1.freetv.fun/94ac30a77cc14c45b9c04a4ea132b314ef9ab82c51bfa1249454a44feb6a270c.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/01/11/large/20240111225144968877_94.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "广东卫视",
       "url": "https://stream1.freetv.fun/0b9a0cc86da3c10d2460bd636da775da2c350a600329404435f7a6b039f5347a.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/01/11/large/20240111225144968877_94.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "广东卫视",
-      "url": "https://stream1.freetv.fun/27c92bb75bb46d1093d175ba4bb487f9265522f18ab6d9bc41a206e412d85276.ctv",
       "logo": "https://epg.pw/media/images/channel/2024/01/11/large/20240111225144968877_94.png",
       "group": "卫视台",
       "category": "satellite"
@@ -1817,13 +1698,6 @@
       "category": "satellite"
     },
     {
-      "name": "广西卫视",
-      "url": "https://stream1.freetv.fun/4c867fa060d93364fea14f76352726bd2ebc55be6154220cd9adac87ffdb4728.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128055652623222_35.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
       "name": "延边卫视",
       "url": "https://stream1.freetv.fun/d2ea3a364fa453b29060ebccb5a06a1941755859c0182ab0f071473c08738fc2.ctv",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531161239615102_64.jpg",
@@ -1833,13 +1707,6 @@
     {
       "name": "延边卫视",
       "url": "https://stream1.freetv.fun/3b8d3617ac26c79d0a9d731fdf2a44fba2a686ba655b28bf3dbbf0d01fa0ba87.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531161239615102_64.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "延边卫视",
-      "url": "https://stream1.freetv.fun/2165d5b43521fde6c8fd35372ffcd84615b7c0bc28a4b48d35fa4a73cb7f9a20.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531161239615102_64.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1909,13 +1776,6 @@
     },
     {
       "name": "东南卫视",
-      "url": "https://stream1.freetv.fun/6b5ea742e1d5e5fddafef28af941cffaa6a9a260ada34bf8e6aa26fbd824dc14.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128055858539901_84.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "东南卫视",
       "url": "https://stream1.freetv.fun/0d99a9f51ddeac599837edb17e8e7f077991333b896ad5b5cb11cc6d1138284d.m3u8",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128055858539901_84.jpg",
       "group": "卫视台",
@@ -1944,20 +1804,6 @@
     },
     {
       "name": "东方卫视",
-      "url": "https://stream1.freetv.fun/6a486bc1e17903686b01c744365eda30a4a370377a838e76fe009d147e06e99d.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "东方卫视",
-      "url": "https://stream1.freetv.fun/0b91610ba4f49cf849d319dba7b570fa0aec705665610aabad041a7ba76e21ff.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "东方卫视",
       "url": "https://stream1.freetv.fun/f46dc4f2d00b02ac6fa95f72948cd951fa1d855920cab31e2bf7815953198730.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
       "group": "卫视台",
@@ -1966,13 +1812,6 @@
     {
       "name": "东方卫视",
       "url": "https://stream1.freetv.fun/636d16f50c8d96b05c6c11994cc91e361e669419cee31b183d4568b76f288d08.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "东方卫视",
-      "url": "https://stream1.freetv.fun/eb7a5a450a87157712e9afc63da8f145ee437bbe67c89afe80ae08611c46c61d.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2021,14 +1860,14 @@
     },
     {
       "name": "江苏卫视",
-      "url": "https://stream1.freetv.fun/6348a8da0f130a1ecb4a91f3dc03dead465b0b77c50851dd96dcedc7e86a199d.m3u8",
+      "url": "https://stream1.freetv.fun/7eeb24db75a813d994e18ea960efe66f52873af8c3e79e3c0fc4ef9c0fe56d87.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530225651709500_84.jpg",
       "group": "卫视台",
       "category": "satellite"
     },
     {
       "name": "江苏卫视",
-      "url": "https://stream1.freetv.fun/7eeb24db75a813d994e18ea960efe66f52873af8c3e79e3c0fc4ef9c0fe56d87.m3u8",
+      "url": "https://stream1.freetv.fun/fd3fc14956befc6c3d1bf8e4e3f940a6f21066ad362d729da7ecf5f268f08fa1.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530225651709500_84.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2049,7 +1888,7 @@
     },
     {
       "name": "江苏卫视",
-      "url": "https://stream1.freetv.fun/3c400e138a465843c4649277da9e6ae4b996405d5c3421d1009bed70012d3b24.m3u8",
+      "url": "https://stream1.freetv.fun/4b3a79c01c9ae45646cd792c7c7818c22a58ed5cb47262cfd65e9895464207bf.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530225651709500_84.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2119,6 +1958,13 @@
     },
     {
       "name": "河北卫视",
+      "url": "https://stream1.freetv.fun/c57a43c8a87e275a57f3140d8695cf36bcd05488c653f26d1659475e168714fe.ctv",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145616881844_72.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "河北卫视",
       "url": "https://stream1.freetv.fun/e61c0d8b6667111dbf351f301877dc65ad441d53a332ed7e6e1cc096122401aa.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145616881844_72.jpg",
       "group": "卫视台",
@@ -2154,28 +2000,7 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://stream1.freetv.fun/7331faf4032e9de329e2c041cd9fa6f95fad0683ef1937a7bbbb76322856b9eb.ctv",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://stream1.freetv.fun/23db28c32ab3480201f1786bd63814a74e07902931ef4aa44300461df3ec1495.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "河南卫视",
       "url": "https://stream1.freetv.fun/cae48024728a173bd9ced7f377e7e520da7a8df590a26a325e46e79d9b7b21e2.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://stream1.freetv.fun/fecfeaf52722969c8ae4de25d50069656b841053e6927e441f392f2d4dd42bd1.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2190,20 +2015,6 @@
     {
       "name": "河南卫视",
       "url": "https://stream1.freetv.fun/aaadc697bfacbe581ebff128ed20deb208b54f1c87f4faef6374eb47ca633cc5.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://stream1.freetv.fun/0b83429accbb5e7cabfb97b00c8748a5606237decccf6e738e3da423ff20fc4c.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "河南卫视",
-      "url": "https://stream1.freetv.fun/ea842ab34e6da31e0eae5bd8be6c4b7d67f0b0c214efaca7ff2c5a1718f7fe55.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2280,28 +2091,7 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://stream1.freetv.fun/34fc3266d2d9c1ade142379c5fea00099374808c93233d10c47a397847ef4ef1.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "https://stream1.freetv.fun/c1a4d029c808a7e0bffa4f5faee17ea8e22006d85305be6026578c3ff77f044d.ctv",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "浙江卫视",
       "url": "https://stream1.freetv.fun/18109b1804a4d4c8acd2a83f3256b7495a047d7f5cf918ef92febd030933bfc2.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "https://stream1.freetv.fun/68f3157a7fc4f93e997642ba9ec0d1ef6563ffeb5663c4dbe01e1d1722fffe21.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
       "group": "卫视台",
       "category": "satellite"
@@ -2329,22 +2119,15 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://stream1.freetv.fun/0e8019a32c95521b041392cfec51450e6603e9b67a0b6f0b0a078303d76f5a45.m3u8",
+      "url": "https://stream1.freetv.fun/684376a6194a203a589e0d3507e50306093a681047673968c2bce8ff573f366a.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
       "group": "卫视台",
       "category": "satellite"
     },
     {
-      "name": "海南卫视",
-      "url": "https://stream1.freetv.fun/468b29e1bee51764e3cf09ee70bf730e44aaeead942f39c43e9010e9da7b7a4a.ctv",
-      "logo": "https://epg.pw/media/images/channel/2021/09/13/large/20210913004059839717_73.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "海南卫视",
-      "url": "https://stream1.freetv.fun/b49eb8c449c75b34dae48f7cba8d8e63de58ca8e034c3095819a17688dd68e10.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2021/09/13/large/20210913004059839717_73.png",
+      "name": "浙江卫视",
+      "url": "https://stream1.freetv.fun/0e8019a32c95521b041392cfec51450e6603e9b67a0b6f0b0a078303d76f5a45.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
       "group": "卫视台",
       "category": "satellite"
     },
@@ -2358,13 +2141,6 @@
     {
       "name": "海南卫视",
       "url": "https://stream1.freetv.fun/da6995829ec05deb1dd4c0b712f639370ead0b369784fb1c653927e4ef0d6c15.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2021/09/13/large/20210913004059839717_73.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "海南卫视",
-      "url": "https://stream1.freetv.fun/55e62d831217f1412d58379dd9b23176a814d8d68d681e96be98fdd0d13e8949.m3u8",
       "logo": "https://epg.pw/media/images/channel/2021/09/13/large/20210913004059839717_73.png",
       "group": "卫视台",
       "category": "satellite"
@@ -2406,14 +2182,7 @@
     },
     {
       "name": "深圳卫视",
-      "url": "https://stream1.freetv.fun/50ebb71eff356541b042553352cac6f9dc5fd3e8bb4f3a712b798227c7129c94.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112310613998_63.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "深圳卫视",
-      "url": "https://stream1.freetv.fun/89590fba13fe06fa83f4c4bc1c821266ba94fcec439b5ce16341cdf213b0cc43.m3u8",
+      "url": "https://stream1.freetv.fun/fe093ae78d163be6cda6a455401da9fb1beee7d36b3c2de0d9e3bb41a4f08be7.ctv",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112310613998_63.png",
       "group": "卫视台",
       "category": "satellite"
@@ -2441,13 +2210,6 @@
     },
     {
       "name": "深圳卫视",
-      "url": "https://stream1.freetv.fun/1500b93ee32378045a1afd75056a497c1ea612f171f50f23abb329761e9f50c1.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112310613998_63.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "深圳卫视",
       "url": "https://stream1.freetv.fun/5d90717a677807af5dd456ddd17f5364b3a2420791105a5a3759d1ada35f394d.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112310613998_63.png",
       "group": "卫视台",
@@ -2456,6 +2218,13 @@
     {
       "name": "深圳卫视",
       "url": "https://stream1.freetv.fun/e20e442b0ac0eb9ee3d6b90302a722223a0074e2f77b10d0d122cde370809c33.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112310613998_63.png",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "深圳卫视",
+      "url": "https://stream1.freetv.fun/1500b93ee32378045a1afd75056a497c1ea612f171f50f23abb329761e9f50c1.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112310613998_63.png",
       "group": "卫视台",
       "category": "satellite"
@@ -2477,20 +2246,6 @@
     {
       "name": "湖北卫视",
       "url": "https://stream1.freetv.fun/3cb6855633c6ae0baf0c863165c9da533d7e5af1302086a525e29355ee31decb.ctv",
-      "logo": "https://epg.pw/media/images/channel/2017/01/08/large/20170108220858481970_23.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "https://stream1.freetv.fun/3e07fcb09b9cdc1828f99c8a1489a58e1b9a560c8a98cce39d1fd0fbede6a33e.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2017/01/08/large/20170108220858481970_23.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "https://stream1.freetv.fun/3ed50eaa9b525447fbea0b393b648febe06da23bc2101f0d9aa019251d1adb06.m3u8",
       "logo": "https://epg.pw/media/images/channel/2017/01/08/large/20170108220858481970_23.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2567,20 +2322,6 @@
     },
     {
       "name": "甘肃卫视",
-      "url": "https://stream1.freetv.fun/fb6dc00781e43fbd03c3a23067e28efa31a49a11fd6e769e519c4c2d19671f40.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531224357857126_28.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "甘肃卫视",
-      "url": "https://stream1.freetv.fun/a8a46c9589408b8449d0fb3c7af39ab070cc89d284b905ba57c13ef68b712e88.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531224357857126_28.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "甘肃卫视",
       "url": "https://stream1.freetv.fun/99644fcec5386d301cf86694d4dae81ee412c0cb3bfb8960231571703b2b9876.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531224357857126_28.jpg",
       "group": "卫视台",
@@ -2637,20 +2378,6 @@
     },
     {
       "name": "贵州卫视",
-      "url": "https://stream1.freetv.fun/363e4472ad7d6a9c376cb0631a6ebed43ee0af641dae020f8ecbf0acb8430b1b.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531144236171971_20.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "贵州卫视",
-      "url": "https://stream1.freetv.fun/e13a733d71909c099105dc02358fb67f3341c94c0e0ac38a79f77b21462e6eda.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531144236171971_20.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "贵州卫视",
       "url": "https://stream1.freetv.fun/b3e41d7e57e01edee53dd076c2bbb91349a18376124d5911fcb436aeba6fb442.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531144236171971_20.jpg",
       "group": "卫视台",
@@ -2658,7 +2385,7 @@
     },
     {
       "name": "贵州卫视",
-      "url": "https://stream1.freetv.fun/d6b82b1d2ac23363c392d7a5b657335de48aeef4aa7d7b558074af09e3cf34ab.m3u8",
+      "url": "https://stream1.freetv.fun/bf25a8f9ae358afd6d44b0f506d98a2fedf154391984e75b838f7a4b844571c5.ctv",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531144236171971_20.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2686,6 +2413,13 @@
     },
     {
       "name": "辽宁卫视",
+      "url": "https://stream1.freetv.fun/c10516095998a84311625ad32c7fc31029d8139653d940a9727f0790f8db8ac5.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060733782674_48.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "辽宁卫视",
       "url": "https://stream1.freetv.fun/2b449066c228b3402ddfa1d6d22c42205291e049e9d68876d2e083155f8e1621.m3u8",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060733782674_48.jpg",
       "group": "卫视台",
@@ -2694,13 +2428,6 @@
     {
       "name": "辽宁卫视",
       "url": "https://stream1.freetv.fun/ca69c045c87a88ca4dee45226a5d6bcbfc8db0906d2eae8e35dcd9548d9ebb8f.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060733782674_48.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "辽宁卫视",
-      "url": "https://stream1.freetv.fun/4e892ac85c872a4f8074a58e93d5d2e0f273a3d7e87e7b862b9f7d11c4b9eb03.m3u8",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060733782674_48.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2721,28 +2448,7 @@
     },
     {
       "name": "重庆卫视",
-      "url": "https://stream1.freetv.fun/b6d384416d31da7e0cddfa4fd42cd1a500b23c17657b217787aa847189770c7a.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311111314058451_54.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "重庆卫视",
-      "url": "https://stream1.freetv.fun/6b02ca587457cae05973fc43e56528776dd7f992da37d4f74f3c3829b8d4821d.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311111314058451_54.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "重庆卫视",
       "url": "https://stream1.freetv.fun/e8ebae6d2e804425fb7eeae76180caf79dbceca34d56013b944e86a4d315aeb5.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311111314058451_54.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "重庆卫视",
-      "url": "https://stream1.freetv.fun/05656c2c8320dc520ec977f4010440bd54bd540fa671c078803b0989a5021f87.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311111314058451_54.png",
       "group": "卫视台",
       "category": "satellite"
@@ -2770,13 +2476,6 @@
     },
     {
       "name": "陕西卫视",
-      "url": "https://stream1.freetv.fun/eb1d7157459fe4c37bbfad23252b85ab628f4e3d14d81aea7b4a014d2658ae41.ctv",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "陕西卫视",
       "url": "https://stream1.freetv.fun/98137d0ff9dd475c57549627bb1e3ad9cb730758a539b72f85966f0735b4f151.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg",
       "group": "卫视台",
@@ -2785,13 +2484,6 @@
     {
       "name": "陕西卫视",
       "url": "https://stream1.freetv.fun/20058cfa981d8fbeaa8fc1afbde907d357b433b9d97977925393a4bbfcb2af3e.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "https://stream1.freetv.fun/d062bebf89ff8ce694e57a530684f6e49b99aad252ffddec1125c39864da76f6.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2819,21 +2511,7 @@
     },
     {
       "name": "云南卫视",
-      "url": "https://stream1.freetv.fun/368e59cc43274d4c5380dfd940d1f40ee03a4b9cb5b1648b01c42b47f2516d8b.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145024469645_82.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "云南卫视",
       "url": "https://stream1.freetv.fun/78d5fdfe5a6a02f95ba9abe9781d88980afafde30f29a80c5ce264ca7c1fe245.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145024469645_82.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "云南卫视",
-      "url": "https://stream1.freetv.fun/e0d72e40da75f2fab185dbcbe50041d8d0b9a9b14f9cfe43c8c7c7f5d1c4649e.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145024469645_82.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2861,13 +2539,6 @@
     },
     {
       "name": "云南卫视",
-      "url": "https://stream1.freetv.fun/f8115021ba0b3a3db04521c16ed96d402ab555376581f19d8349c3c25855abdb.ctv",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145024469645_82.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "云南卫视",
       "url": "https://stream1.freetv.fun/aceed9a40621856e78e08c864999985a2c373799ed59361c3cf5434d6ccfff4a.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145024469645_82.jpg",
       "group": "卫视台",
@@ -2883,13 +2554,6 @@
     {
       "name": "云南卫视",
       "url": "https://stream1.freetv.fun/c0e1952442c1ae44533949c512108508a74f96832eb8be8c3c0528460bbad827.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145024469645_82.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "云南卫视",
-      "url": "https://stream1.freetv.fun/fefd2762b3e30335504c696c779bd5ca686d439751cbc3515ee094f39825fdc1.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531145024469645_82.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2951,13 +2615,6 @@
       "category": "satellite"
     },
     {
-      "name": "凤凰卫视",
-      "url": "https://stream1.freetv.fun/e6886dbde2158fbb51da8cd6db21e2bb5fb68f4e5aa4db51e3589f30c20a13d8.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128061049622730_55.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
       "name": "凤凰中文",
       "url": "https://stream1.freetv.fun/c8ad10f8d135ebbea6b77779874c1d8a6da07d925786ac11f855c0dfa87b4487.ctv",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128061049622730_55.png",
@@ -3008,6 +2665,13 @@
     },
     {
       "name": "黑龙江卫视",
+      "url": "https://stream1.freetv.fun/15e3902b92422f6e8367755fa0ec9cd4b673989eedb32e9e2013c2bb142aabde.ctv",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531154335673922_21.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "黑龙江卫视",
       "url": "https://stream1.freetv.fun/c2eb56785fef74104edf03004c9864576aaf84c9b5084cf14001c9b9e136877f.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531154335673922_21.jpg",
       "group": "卫视台",
@@ -3016,13 +2680,6 @@
     {
       "name": "黑龙江卫视",
       "url": "https://stream1.freetv.fun/8cd16038f16bfc0dca7a3786e0332da84a2420e19a899dcfa14fd350160bb388.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531154335673922_21.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "黑龙江卫视",
-      "url": "https://stream1.freetv.fun/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531154335673922_21.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -3122,34 +2779,6 @@
       "name": "cctv5 plus体育赛事",
       "url": "https://stream1.freetv.fun/518f11d132212440db2e1a3b39daf7109482323163bedd6be790ac894d3f83e3.ctv",
       "logo": "https://epg.pw/media/images/channel/2026/06/20/large/20260620062554137493_74.png",
-      "group": "体育类",
-      "category": "sports"
-    },
-    {
-      "name": "cctv-风云足球",
-      "url": "https://stream1.freetv.fun/494371c4bee282afc8ad81cdcc4e4ec620ee27173e31ac19b2e7374df81d313b.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/10/large/20220510165533742367_97.jpg",
-      "group": "体育类",
-      "category": "sports"
-    },
-    {
-      "name": "cctv-风云足球",
-      "url": "https://stream1.freetv.fun/55f515f7eb8037960ded78e032f14d619471e37be96c536f0baec16fec1ca8fe.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/10/large/20220510165533742367_97.jpg",
-      "group": "体育类",
-      "category": "sports"
-    },
-    {
-      "name": "cctv-风云足球",
-      "url": "https://stream1.freetv.fun/2938fff94d8309aabb9c1df0ab8668be2a326e05c78df4d3a20a6c0a976f3724.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/10/large/20220510165533742367_97.jpg",
-      "group": "体育类",
-      "category": "sports"
-    },
-    {
-      "name": "cctv-风云足球",
-      "url": "https://stream1.freetv.fun/8b470dae1ad61813921b33f439c56ffad5e5a2cc3410542d4cb98c6d75a0a5ce.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/10/large/20220510165533742367_97.jpg",
       "group": "体育类",
       "category": "sports"
     },
@@ -3343,27 +2972,6 @@
       "category": "movie"
     },
     {
-      "name": "cctv-第一剧场",
-      "url": "https://stream1.freetv.fun/49f523cef82fbdfa518e47a344347038bfa77373f34c1393dc506ba18516d582.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/09/07/large/20220907150153591598_13.jpg",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "cctv-第一剧场",
-      "url": "https://stream1.freetv.fun/62caf261ff5c23c742e464f4875e53eaff8f262cdd1ea1b612a6537163a32a7a.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/09/07/large/20220907150153591598_13.jpg",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "chc动作电影",
-      "url": "https://stream1.freetv.fun/2522efdef1606bf100dc474e08eed75036e6f33bd62a47a54ddf6a00b79b0ce7.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204146046493_74.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
       "name": "chc动作电影",
       "url": "https://stream1.freetv.fun/e68a7d1891c56f259aeb03c66b395ba2e342a8c28860ff4c99284814f28ec16e.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204146046493_74.png",
@@ -3399,20 +3007,6 @@
       "category": "movie"
     },
     {
-      "name": "chc动作电影",
-      "url": "https://stream1.freetv.fun/2f2e29b8759a2458730dc1f3686024472691952a50e787fe075944d0cb17f36e.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204146046493_74.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "chc家庭影院",
-      "url": "https://stream1.freetv.fun/7190c4b7871ed14335fec665c7ff14ebab77801737479b3fdafc4c6d908886ed.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204118595367_23.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
       "name": "chc家庭影院",
       "url": "https://stream1.freetv.fun/16f1eb82e9c0595d7a29810b7259a0d02481e4c8c41bd426fa9843a4f4c97ea5.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204118595367_23.png",
@@ -3436,6 +3030,13 @@
     {
       "name": "chc影迷电影",
       "url": "https://stream1.freetv.fun/e19f53c2ac2bb7cbd8a9efd6fab6690900c57cd2c8b45b9c910538be57f714d1.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2026/02/26/large/20260226032425495400_69.jpg",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "chc影迷电影",
+      "url": "https://stream1.freetv.fun/7e5bfba7669a360f9ceee2e2641ca7d527e551e211009ec569fca31d4689919d.m3u8",
       "logo": "https://epg.pw/media/images/channel/2026/02/26/large/20260226032425495400_69.jpg",
       "group": "电影类",
       "category": "movie"
@@ -3500,6 +3101,405 @@
       "name": "乐清新闻",
       "url": "http://33809.hlsplay.aodianyun.com/guangdianyun_33809/tv_channel_170.m3u8",
       "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "余姚新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "农安新闻综合",
+      "url": "https://stream2.jlntv.cn/naxw/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "利川新闻综合",
+      "url": "http://uni6rtmp.tulix.tv:1935/vbstv/vbsabr.smil/chunklist_w439903609_b1228800.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "南阳新闻",
+      "url": "http://30539.hlsplay.aodianyun.com/lms_30539/tv_channel_142.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "吉林市新闻综合",
+      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "吴江新闻综合",
+      "url": "http://30515.hlsplay.aodianyun.com/lms_30515/tv_channel_239.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "四川 Ⅰ 四川新闻台",
+      "url": "http://scgctvshow.sctv.com/hdlive/sctv4/index.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "四平新闻综合",
+      "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "宿州新闻综合",
+      "url": "http://live.ahsz.tv/video/s10001-szzh/index.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "山东新闻",
+      "url": "http://livealone302.iqilu.com/iqilu/ggpd.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "广水新闻综合",
+      "url": "http://guangshui.live.tempsource.cjyun.org/videotmp/s10146-GSXW.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "延边新闻综合",
+      "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "松原新闻综合",
+      "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "武进新闻",
+      "url": "https://live.wjyanghu.com/live/CH1.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "江津新闻综合",
+      "url": "http://222.179.155.21:1935/ch1.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "浙江新闻",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "涡阳新闻综合",
+      "url": "http://220.180.110.101:8083/videos/live/36/57/hwEHU4UVQ1Iv5/hwEHU4UVQ1Iv5.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "湘潭新闻综合",
+      "url": "http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "滁州市广播电视台 新闻综合频道",
+      "url": "http://live.cztv.cc:85/live/xwpd.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "滨海新闻",
+      "url": "http://60.30.52.41/live/bhtv1/playlist.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "漳州新闻综合",
+      "url": "https://31182.hlsplay.aodianyun.com/lms_31182/tv_channel_175.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "灵台新闻综合",
+      "url": "http://117.156.28.119/270000001111/1110000145/index.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "白城新闻综合",
+      "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "白山新闻综合",
+      "url": "https://stream2.jlntv.cn/baishan1/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "福州广播电视台新闻综合频道",
+      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "篮球资讯",
+      "url": "http://223.110.245.139/PLTV/4/224/3221227023/index.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "萧山新闻综合",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "蓬安新闻综合",
+      "url": "http://palive.patv123.com:8091/live/xwpd_800K.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "西安商务资讯",
+      "url": "http://stream2.xiancity.cn/xatv3/playlist.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "西安新闻",
+      "url": "http://stream2.xiancity.cn/xatv1/playlist.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "辽源新闻综合",
+      "url": "https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "通化新闻",
+      "url": "https://stream2.jlntv.cn/tonghua1/sd/live.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "邗江资讯",
+      "url": "http://223.110.245.139/PLTV/4/224/3221227154/index.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "酒泉新闻综合",
+      "url": "http://117.156.28.119/270000001111/1110000001/index.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "长沙新闻",
+      "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "靖江新闻綜合",
+      "url": "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "鹤壁新闻综合",
+      "url": "http://pili-live-hls.hebitv.com/hebi/hebi.m3u8",
+      "logo": "",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "中天新闻",
+      "url": "https://stream1.freetv.fun/966a882718752fcf477567b8ecca5a53feb6bbf6b7e60a8d1030f9be6892c25d.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/03/05/large/20220305151207450324_69.png",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "中天新闻",
+      "url": "https://stream1.freetv.fun/d5a6ec037d2c4635d144520d0ddf989faeb6a5f8d5d85e3c5a5c07d2ca2d79b3.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/03/05/large/20220305151207450324_69.png",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "东莞新闻综合",
+      "url": "https://stream1.freetv.fun/0e4ec0d4d0c1ee3ba02ddb214dc5cc5a5f754b50fbf81ee700f1af9d67eeb9d0.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/11/01/large/20221101014703270530_22.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "珲春新闻综合",
+      "url": "https://stream1.freetv.fun/a00165c7e2f02d531f807233f03aaa048d27fb00573a4c6754c8a158172d394f.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2024/03/12/large/20240312205453249542_90.png",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "内江新闻",
+      "url": "rtmp://njzb.scnj.tv:1938/live/xwzh_xwzh800",
+      "logo": "https://epg.pw/media/images/channel/2023/07/22/large/20230722142242811328_18.png",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "南京新闻综合",
+      "url": "https://stream1.freetv.fun/e9deb5685153dd44ad5a5b7ad48061bc57a7444cc719aa8f465c2461ebae7cba.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150344913095_13.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "辉南新闻综合",
+      "url": "https://stream1.freetv.fun/4999ec1f17e1d02536cd56f03e18d8c71c70d4a64864dee94b942f6343f1ad17.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150344913095_13.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "辉南新闻综合",
+      "url": "https://stream1.freetv.fun/08aada616fdc07024873565514926140a61b59ef8226c0870ac5c3277410d34f.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150344913095_13.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "南宁新闻综合",
+      "url": "https://stream1.freetv.fun/407744f7fb47c88ea74cdafe06903296c02e65ec29ef487568b8a2a2ac66c80e.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/06/11/large/20220611224520871696_94.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "辉南新闻综合",
+      "url": "https://stream1.freetv.fun/e456e9d9223e13a0cd6744c6d8d21a557d052eb55e34142db2e8eac7dd1b8e1c.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/11/01/large/20221101002314166539_20.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "辉南新闻综合",
+      "url": "https://stream1.freetv.fun/f7662456e5bdc5604a9a696d21fff1bc93aae6f38bfaea21414848cbb807ad4a.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/11/01/large/20221101002314166539_20.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "嘉兴新闻综合",
+      "url": "https://stream1.freetv.fun/896ca707b844180e10fd9501bddd73f95d1493423adb2f0ae0acdff060297426.m3u8",
+      "logo": "https://epg.pw/media/img/logo/3_102.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "嘉兴新闻综合",
+      "url": "https://stream1.freetv.fun/9d600940370782513e0785665a98b7c45516a6ed1a1a4f2de8e2f68270ed77e9.m3u8",
+      "logo": "https://epg.pw/media/img/logo/3_102.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "嘉兴新闻综合",
+      "url": "https://stream1.freetv.fun/25aff028541e1b2c096f6df8a2277c518262c6c1b89e017ccc0c1967708e288e.m3u8",
+      "logo": "https://epg.pw/media/img/logo/3_102.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "太谷新闻综合",
+      "url": "https://stream1.freetv.fun/8f602122de2f42aa4be17046a365eaf5c63229adc490509a1b8f0037e6444359.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/10/23/large/20221023010857799299_19.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "东莞新闻综合",
+      "url": "https://stream1.freetv.fun/3a8bc2a33209245152c953716faa97cb6f72fd8090a2485f1e099c1ce1becd5d.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/11/02/large/20221102234617846892_18.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "东莞新闻综合",
+      "url": "https://stream1.freetv.fun/9f43896bbea68d05a4ca43c45893f843057deab8532475242b0a525f089a33f6.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/11/02/large/20221102234617846892_18.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "衡阳新闻综合",
+      "url": "https://stream1.freetv.fun/7736c570e160eec2b8924716990f4cbd7539a6f8bea13d7b83f2efe3d414962e.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/10/31/large/20221031232831325255_59.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "涡阳新闻综合",
+      "url": "https://stream1.freetv.fun/54f9fa1dce001670dd44bbee398c87cff56bef15c46b93dc94f8f7849c12631f.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/10/31/large/20221031232831325255_59.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "大安新闻综合",
+      "url": "https://stream1.freetv.fun/4e3c60a7236120c2bee70b13b5947036e26e1f25ca4bcc5e68297675eb9a284b.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/10/31/large/20221031232831325255_59.jpg",
       "group": "新闻类",
       "category": "news"
     }
