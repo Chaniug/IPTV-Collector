@@ -326,6 +326,43 @@ http://223.110.245.170/PLTV/3/224/3221227252/index.m3u8
 #EXTINF:-1 tvg-id="黑龙卫视" tvg-name="黑龙卫视" tvg-logo="" group-title="卫视台",黑龙卫视
 http://125.210.152.18:9090/live/HLJWSHD_H265.m3u8
 
+#EXTINF:-1 tvg-id="动漫1解说" tvg-name="动漫•1「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",动漫•1「解说」
+https://cdn.ttvb.eu.org/huya/19757963
+#EXTINF:-1 tvg-id="茶啊二中动画" tvg-name="茶啊二中「动画」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",茶啊二中「动画」
+https://cdn.ttvb.eu.org/huya/11213191
+#EXTINF:-1 tvg-id="哆啦A梦动漫" tvg-name="哆啦A梦「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",哆啦A梦「动漫」
+https://cdn.ttvb.eu.org/huya/11601963
+#EXTINF:-1 tvg-id="航海王动漫" tvg-name="航海王「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",航海王「动漫」
+https://cdn.ttvb.eu.org/huya/16913382
+#EXTINF:-1 tvg-id="七龙珠动漫" tvg-name="七龙珠「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",七龙珠「动漫」
+https://cdn.ttvb.eu.org/huya/11601966
+#EXTINF:-1 tvg-id="猫和老鼠动漫" tvg-name="猫和老鼠「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",猫和老鼠「动漫」
+https://cdn.ttvb.eu.org/huya/11352879
+#EXTINF:-1 tvg-id="中华小当家动漫" tvg-name="中华小当家「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",中华小当家「动漫」
+https://cdn.ttvb.eu.org/huya/11342413
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="" group-title="卡通类",优漫卡通
+http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="" group-title="卡通类",优漫卡通
+http://223.110.243.171/PLTV/3/224/3221226982/index.m3u8
+#EXTINF:-1 tvg-id="动画王国" tvg-name="动画王国" tvg-logo="" group-title="卡通类",动画王国
+http://183.207.248.71/cntv/live1/donghuawg/donghuawg
+#EXTINF:-1 tvg-id="南京少儿" tvg-name="南京少儿" tvg-logo="" group-title="卡通类",南京少儿
+https://live.nbs.cn/channels/njtv/sepd/m3u8:500k/live.m3u8
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="" group-title="卡通类",嘉佳卡通
+http://223.110.245.139/PLTV/4/224/3221227009/index.m3u8
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="" group-title="卡通类",嘉佳卡通
+http://112.25.48.68/live/program/live/jjkt/1300000/mnf.m3u8
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="" group-title="卡通类",山东少儿
+http://livealone302.iqilu.com/iqilu/sepd.m3u8
+#EXTINF:-1 tvg-id="炫动卡通" tvg-name="炫动卡通" tvg-logo="" group-title="卡通类",炫动卡通
+http://223.110.245.139/PLTV/4/224/3221226388/index.m3u8
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="" group-title="卡通类",金鹰卡通
+http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="" group-title="卡通类",金鹰卡通
+http://223.110.241.149:6610/gitv/live1/G_JINYING/G_JINYING/1.m3u8
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="" group-title="卡通类",金鹰卡通
+http://112.25.48.68/live/program/live/jykt/1300000/mnf.m3u8
+
 #EXTINF:-1 tvg-id="农安新闻综合" tvg-name="农安新闻综合" tvg-logo="" group-title="新闻类",农安新闻综合
 https://stream2.jlntv.cn/naxw/sd/live.m3u8
 #EXTINF:-1 tvg-id="吉林市新闻综合" tvg-name="吉林市新闻综合" tvg-logo="" group-title="新闻类",吉林市新闻综合
@@ -420,4 +457,45 @@ http://183.207.248.71/cntv/live1/jdianying/jdianying
 http://stream2.xiancity.cn/xatv4/playlist.m3u8
 #EXTINF:-1 tvg-id="高清电影" tvg-name="高清电影" tvg-logo="" group-title="电影类",高清电影
 http://39.134.19.76/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/index.m3u8
+
+#EXTINF:-1 tvg-id="BeijingTrafficRadioTV" tvg-name="Beijing Traffic Radio TV" tvg-logo="" group-title="其他台",Beijing Traffic Radio TV
+http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="BeijingYouthRadio" tvg-name="Beijing Youth Radio" tvg-logo="" group-title="其他台",Beijing Youth Radio
+http://audiolive.rbc.cn:1935/live/am927/96K/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel" tvg-name="BRTV Kaku Childrens Channel" tvg-logo="" group-title="其他台",BRTV Kaku Childrens Channel
+http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+#EXTINF:-1 tvg-id="ChaozhouPublicChannel" tvg-name="Chaozhou Public Channel" tvg-logo="" group-title="其他台",Chaozhou Public Channel
+http://113.64.146.48:1688/hls/4/index.m3u8
+#EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel" tvg-name="Chifeng Comprehensive News Chanel" tvg-logo="" group-title="其他台",Chifeng Comprehensive News Chanel
+http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel" tvg-name="CND Film Middle School Channel" tvg-logo="" group-title="其他台",CND Film Middle School Channel
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
+#EXTINF:-1 tvg-id="FoshanNewsTV" tvg-name="Foshan News TV" tvg-logo="" group-title="其他台",Foshan News TV
+http://dslive.grtn.cn/fszh/sd/live.m3u8
+#EXTINF:-1 tvg-id="FujianComprehensiveChannel" tvg-name="Fujian Comprehensive Channel" tvg-logo="" group-title="其他台",Fujian Comprehensive Channel
+http://120.39.52.202:5140/福建综合
+#EXTINF:-1 tvg-id="GoldenEagleCartoon" tvg-name="Golden Eagle Cartoon" tvg-logo="" group-title="其他台",Golden Eagle Cartoon
+http://1.24.190.98:10080/hls/51/index.m3u8
+#EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel" tvg-name="Guangxi Variety & Travel Channel" tvg-logo="" group-title="其他台",Guangxi Variety & Travel Channel
+http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="JiangxiChildrensChannel" tvg-name="Jiangxi Children's Channel" tvg-logo="" group-title="其他台",Jiangxi Children's Channel
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8
+#EXTINF:-1 tvg-id="JiangxiCityChannel" tvg-name="Jiangxi City Channel" tvg-logo="" group-title="其他台",Jiangxi City Channel
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8
+#EXTINF:-1 tvg-id="JiangxiEconomyLifeChannel" tvg-name="Jiangxi Economy & Life Channel" tvg-logo="" group-title="其他台",Jiangxi Economy & Life Channel
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8
+#EXTINF:-1 tvg-id="JiangxiMovieChannel" tvg-name="Jiangxi Movie Channel" tvg-logo="" group-title="其他台",Jiangxi Movie Channel
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8
+#EXTINF:-1 tvg-id="JiangxiPublicAgricultureChannel" tvg-name="Jiangxi Public & Agriculture Channel" tvg-logo="" group-title="其他台",Jiangxi Public & Agriculture Channel
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8
+#EXTINF:-1 tvg-id="JilinCityChannel" tvg-name="Jilin City Channel" tvg-logo="" group-title="其他台",Jilin City Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
+#EXTINF:-1 tvg-id="JilinLifestyleChannel" tvg-name="Jilin Lifestyle Channel" tvg-logo="" group-title="其他台",Jilin Lifestyle Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
+#EXTINF:-1 tvg-id="JilinMovieChannel" tvg-name="Jilin Movie Channel" tvg-logo="" group-title="其他台",Jilin Movie Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+#EXTINF:-1 tvg-id="JilinRuralChannel" tvg-name="Jilin Rural Channel" tvg-logo="" group-title="其他台",Jilin Rural Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
+#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="" group-title="其他台",Jingmen Comprehensive News Channel
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 

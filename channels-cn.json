@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-23T05:46:09.648Z",
-  "count": 208,
+  "update": "2026-12-24T05:49:17.293Z",
+  "count": 246,
   "sources": 8,
   "channels": [
     {
@@ -1458,6 +1458,272 @@
       "logo": "",
       "group": "新闻类",
       "category": "news"
+    },
+    {
+      "name": "动漫•1「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/19757963",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "茶啊二中「动画」",
+      "url": "https://cdn.ttvb.eu.org/huya/11213191",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "哆啦A梦「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11601963",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "航海王「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/16913382",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "七龙珠「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11601966",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "猫和老鼠「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11352879",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "中华小当家「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11342413",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "优漫卡通",
+      "url": "http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "优漫卡通",
+      "url": "http://223.110.243.171/PLTV/3/224/3221226982/index.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "动画王国",
+      "url": "http://183.207.248.71/cntv/live1/donghuawg/donghuawg",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "南京少儿",
+      "url": "https://live.nbs.cn/channels/njtv/sepd/m3u8:500k/live.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "嘉佳卡通",
+      "url": "http://223.110.245.139/PLTV/4/224/3221227009/index.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "嘉佳卡通",
+      "url": "http://112.25.48.68/live/program/live/jjkt/1300000/mnf.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "山东少儿",
+      "url": "http://livealone302.iqilu.com/iqilu/sepd.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "炫动卡通",
+      "url": "http://223.110.245.139/PLTV/4/224/3221226388/index.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "金鹰卡通",
+      "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "金鹰卡通",
+      "url": "http://223.110.241.149:6610/gitv/live1/G_JINYING/G_JINYING/1.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "金鹰卡通",
+      "url": "http://112.25.48.68/live/program/live/jykt/1300000/mnf.m3u8",
+      "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "Beijing Traffic Radio TV",
+      "url": "http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Beijing Youth Radio",
+      "url": "http://audiolive.rbc.cn:1935/live/am927/96K/tzwj_video.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "BRTV Kaku Childrens Channel",
+      "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Chaozhou Public Channel",
+      "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Chifeng Comprehensive News Chanel",
+      "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "CND Film Middle School Channel",
+      "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Foshan News TV",
+      "url": "http://dslive.grtn.cn/fszh/sd/live.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Fujian Comprehensive Channel",
+      "url": "http://120.39.52.202:5140/福建综合",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Golden Eagle Cartoon",
+      "url": "http://1.24.190.98:10080/hls/51/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Guangxi Variety & Travel Channel",
+      "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jiangxi Children's Channel",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jiangxi City Channel",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jiangxi Economy & Life Channel",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jiangxi Movie Channel",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jiangxi Public & Agriculture Channel",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jilin City Channel",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jilin Lifestyle Channel",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jilin Movie Channel",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jilin Rural Channel",
+      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jingmen Comprehensive News Channel",
+      "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
     }
   ]
 }
