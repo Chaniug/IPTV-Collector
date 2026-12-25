@@ -326,20 +326,6 @@ http://223.110.245.170/PLTV/3/224/3221227252/index.m3u8
 #EXTINF:-1 tvg-id="黑龙卫视" tvg-name="黑龙卫视" tvg-logo="" group-title="卫视台",黑龙卫视
 http://125.210.152.18:9090/live/HLJWSHD_H265.m3u8
 
-#EXTINF:-1 tvg-id="动漫1解说" tvg-name="动漫•1「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",动漫•1「解说」
-https://cdn.ttvb.eu.org/huya/19757963
-#EXTINF:-1 tvg-id="茶啊二中动画" tvg-name="茶啊二中「动画」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",茶啊二中「动画」
-https://cdn.ttvb.eu.org/huya/11213191
-#EXTINF:-1 tvg-id="哆啦A梦动漫" tvg-name="哆啦A梦「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",哆啦A梦「动漫」
-https://cdn.ttvb.eu.org/huya/11601963
-#EXTINF:-1 tvg-id="航海王动漫" tvg-name="航海王「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",航海王「动漫」
-https://cdn.ttvb.eu.org/huya/16913382
-#EXTINF:-1 tvg-id="七龙珠动漫" tvg-name="七龙珠「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",七龙珠「动漫」
-https://cdn.ttvb.eu.org/huya/11601966
-#EXTINF:-1 tvg-id="猫和老鼠动漫" tvg-name="猫和老鼠「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",猫和老鼠「动漫」
-https://cdn.ttvb.eu.org/huya/11352879
-#EXTINF:-1 tvg-id="中华小当家动漫" tvg-name="中华小当家「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",中华小当家「动漫」
-https://cdn.ttvb.eu.org/huya/11342413
 #EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="" group-title="卡通类",优漫卡通
 http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
 #EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="" group-title="卡通类",优漫卡通
@@ -362,6 +348,20 @@ http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 http://223.110.241.149:6610/gitv/live1/G_JINYING/G_JINYING/1.m3u8
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="" group-title="卡通类",金鹰卡通
 http://112.25.48.68/live/program/live/jykt/1300000/mnf.m3u8
+#EXTINF:-1 tvg-id="动漫1解说" tvg-name="动漫•1「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",动漫•1「解说」
+https://cdn.ttvb.eu.org/huya/19757963
+#EXTINF:-1 tvg-id="茶啊二中动画" tvg-name="茶啊二中「动画」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",茶啊二中「动画」
+https://cdn.ttvb.eu.org/huya/11213191
+#EXTINF:-1 tvg-id="哆啦A梦动漫" tvg-name="哆啦A梦「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",哆啦A梦「动漫」
+https://cdn.ttvb.eu.org/huya/11601963
+#EXTINF:-1 tvg-id="航海王动漫" tvg-name="航海王「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",航海王「动漫」
+https://cdn.ttvb.eu.org/huya/16913382
+#EXTINF:-1 tvg-id="七龙珠动漫" tvg-name="七龙珠「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",七龙珠「动漫」
+https://cdn.ttvb.eu.org/huya/11601966
+#EXTINF:-1 tvg-id="猫和老鼠动漫" tvg-name="猫和老鼠「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",猫和老鼠「动漫」
+https://cdn.ttvb.eu.org/huya/11352879
+#EXTINF:-1 tvg-id="中华小当家动漫" tvg-name="中华小当家「动漫」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="卡通类",中华小当家「动漫」
+https://cdn.ttvb.eu.org/huya/11342413
 
 #EXTINF:-1 tvg-id="农安新闻综合" tvg-name="农安新闻综合" tvg-logo="" group-title="新闻类",农安新闻综合
 https://stream2.jlntv.cn/naxw/sd/live.m3u8
@@ -402,8 +402,6 @@ http://223.110.245.139/PLTV/4/224/3221227154/index.m3u8
 #EXTINF:-1 tvg-id="酒泉新闻综合" tvg-name="酒泉新闻综合" tvg-logo="" group-title="新闻类",酒泉新闻综合
 http://117.156.28.119/270000001111/1110000001/index.m3u8
 
-#EXTINF:-1 tvg-id="睛彩篮球移动" tvg-name="睛彩篮球「移动」" tvg-logo="https://iptv.yang-1989.xyz/logo/睛彩篮球.webp" group-title="体育类",睛彩篮球「移动」
-http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="" group-title="体育类",五星体育
 http://223.110.245.147/ott.js.chinamobile.com/PLTV/3/224/3221226799/index.m3u8
 #EXTINF:-1 tvg-id="山东体育" tvg-name="山东体育" tvg-logo="" group-title="体育类",山东体育
@@ -424,17 +422,9 @@ http://112.25.48.68/live/program/live/hdnba3/4000000/mnf.m3u8
 http://112.25.48.68/live/program/live/hdnba5/4000000/mnf.m3u8
 #EXTINF:-1 tvg-id="百事通体育7" tvg-name="百事通体育7" tvg-logo="" group-title="体育类",百事通体育7
 http://112.25.48.68/live/program/live/hdnba7/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="睛彩篮球移动" tvg-name="睛彩篮球「移动」" tvg-logo="https://iptv.yang-1989.xyz/logo/睛彩篮球.webp" group-title="体育类",睛彩篮球「移动」
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
 
-#EXTINF:-1 tvg-id="电影1解说" tvg-name="电影•1「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",电影•1「解说」
-https://cdn.ttvb.eu.org/huya/20289754
-#EXTINF:-1 tvg-id="电影2解说" tvg-name="电影•2「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",电影•2「解说」
-https://cdn.ttvb.eu.org/huya/24983280
-#EXTINF:-1 tvg-id="电影3解说" tvg-name="电影•3「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",电影•3「解说」
-https://cdn.ttvb.eu.org/huya/24396428
-#EXTINF:-1 tvg-id="恐怖电影解说" tvg-name="恐怖电影「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",恐怖电影「解说」
-https://cdn.ttvb.eu.org/huya/23419131
-#EXTINF:-1 tvg-id="止戈电影解说" tvg-name="止戈电影「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",止戈电影「解说」
-https://cdn.ttvb.eu.org/huya/19863777
 #EXTINF:-1 tvg-id="万州影视" tvg-name="万州影视" tvg-logo="" group-title="电影类",万州影视
 http://123.146.162.24:8013/tslslive/vWlnEzU/hls/live_sd.m3u8
 #EXTINF:-1 tvg-id="京视剧场" tvg-name="京视剧场" tvg-logo="" group-title="电影类",京视剧场
@@ -457,6 +447,16 @@ http://183.207.248.71/cntv/live1/jdianying/jdianying
 http://stream2.xiancity.cn/xatv4/playlist.m3u8
 #EXTINF:-1 tvg-id="高清电影" tvg-name="高清电影" tvg-logo="" group-title="电影类",高清电影
 http://39.134.19.76/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/index.m3u8
+#EXTINF:-1 tvg-id="电影1解说" tvg-name="电影•1「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",电影•1「解说」
+https://cdn.ttvb.eu.org/huya/20289754
+#EXTINF:-1 tvg-id="电影2解说" tvg-name="电影•2「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",电影•2「解说」
+https://cdn.ttvb.eu.org/huya/24983280
+#EXTINF:-1 tvg-id="电影3解说" tvg-name="电影•3「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",电影•3「解说」
+https://cdn.ttvb.eu.org/huya/24396428
+#EXTINF:-1 tvg-id="恐怖电影解说" tvg-name="恐怖电影「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",恐怖电影「解说」
+https://cdn.ttvb.eu.org/huya/23419131
+#EXTINF:-1 tvg-id="止戈电影解说" tvg-name="止戈电影「解说」" tvg-logo="https://epg.yang-1989.xyz/logo/虎牙.png" group-title="电影类",止戈电影「解说」
+https://cdn.ttvb.eu.org/huya/19863777
 
 #EXTINF:-1 tvg-id="BeijingTrafficRadioTV" tvg-name="Beijing Traffic Radio TV" tvg-logo="" group-title="其他台",Beijing Traffic Radio TV
 http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
@@ -498,4 +498,24 @@ https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/i
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
 #EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="" group-title="其他台",Jingmen Comprehensive News Channel
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
+#EXTINF:-1 tvg-id="KangbaTV" tvg-name="Kangba TV" tvg-logo="" group-title="其他台",Kangba TV
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel" tvg-name="Lanzhou Comprehensive News Channel" tvg-logo="" group-title="其他台",Lanzhou Comprehensive News Channel
+https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel" tvg-name="Lanzhou Culture & Tourism Channel" tvg-logo="" group-title="其他台",Lanzhou Culture & Tourism Channel
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 tvg-id="LiangshanTV" tvg-name="Liangshan TV" tvg-logo="" group-title="其他台",Liangshan TV
+http://118.122.2.29:9999/hls/47/index.m3u8
+#EXTINF:-1 tvg-id="NanchangNewsGeneralistChannel" tvg-name="Nanchang News & Generalist Channel" tvg-logo="" group-title="其他台",Nanchang News & Generalist Channel
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV" tvg-name="Nei Monggol TV" tvg-logo="" group-title="其他台",Nei Monggol TV
+http://1.24.190.98:10080/hls/39/index.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV" tvg-name="Nei Monggol TV" tvg-logo="" group-title="其他台",Nei Monggol TV
+http://110.19.156.172:9901/tsfile/live/1003_1.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV" tvg-name="Nei Monggol TV" tvg-logo="" group-title="其他台",Nei Monggol TV
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" tvg-logo="" group-title="其他台",Nei Monggol TV 2 Mongolian Culture Channel
+http://1.24.190.98:10080/hls/40/index.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" tvg-logo="" group-title="其他台",Nei Monggol TV 2 Mongolian Culture Channel
+http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 

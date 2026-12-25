@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-24T05:49:17.293Z",
-  "count": 246,
+  "update": "2026-12-25T05:40:00.972Z",
+  "count": 256,
   "sources": 8,
   "channels": [
     {
@@ -1138,13 +1138,6 @@
       "category": "satellite"
     },
     {
-      "name": "睛彩篮球「移动」",
-      "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989",
-      "logo": "https://iptv.yang-1989.xyz/logo/睛彩篮球.webp",
-      "group": "体育类",
-      "category": "sports"
-    },
-    {
       "name": "五星体育",
       "url": "http://223.110.245.147/ott.js.chinamobile.com/PLTV/3/224/3221226799/index.m3u8",
       "logo": "",
@@ -1215,39 +1208,11 @@
       "category": "sports"
     },
     {
-      "name": "电影•1「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/20289754",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "电影•2「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/24983280",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "电影•3「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/24396428",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "恐怖电影「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/23419131",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "止戈电影「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/19863777",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
+      "name": "睛彩篮球「移动」",
+      "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989",
+      "logo": "https://iptv.yang-1989.xyz/logo/睛彩篮球.webp",
+      "group": "体育类",
+      "category": "sports"
     },
     {
       "name": "万州影视",
@@ -1323,6 +1288,41 @@
       "name": "高清电影",
       "url": "http://39.134.19.76/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/index.m3u8",
       "logo": "",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "电影•1「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/20289754",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "电影•2「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/24983280",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "电影•3「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/24396428",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "恐怖电影「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/23419131",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "止戈电影「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/19863777",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
       "group": "电影类",
       "category": "movie"
     },
@@ -1460,55 +1460,6 @@
       "category": "news"
     },
     {
-      "name": "动漫•1「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/19757963",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "茶啊二中「动画」",
-      "url": "https://cdn.ttvb.eu.org/huya/11213191",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "哆啦A梦「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11601963",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "航海王「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/16913382",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "七龙珠「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11601966",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "猫和老鼠「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11352879",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "中华小当家「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11342413",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
       "name": "优漫卡通",
       "url": "http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8",
       "logo": "",
@@ -1582,6 +1533,55 @@
       "name": "金鹰卡通",
       "url": "http://112.25.48.68/live/program/live/jykt/1300000/mnf.m3u8",
       "logo": "",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "动漫•1「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/19757963",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "茶啊二中「动画」",
+      "url": "https://cdn.ttvb.eu.org/huya/11213191",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "哆啦A梦「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11601963",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "航海王「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/16913382",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "七龙珠「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11601966",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "猫和老鼠「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11352879",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "中华小当家「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11342413",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
       "group": "卡通类",
       "category": "cartoon"
     },
@@ -1721,6 +1721,76 @@
     {
       "name": "Jingmen Comprehensive News Channel",
       "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Kangba TV",
+      "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Lanzhou Comprehensive News Channel",
+      "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Lanzhou Culture & Tourism Channel",
+      "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Liangshan TV",
+      "url": "http://118.122.2.29:9999/hls/47/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Nanchang News & Generalist Channel",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Nei Monggol TV",
+      "url": "http://1.24.190.98:10080/hls/39/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Nei Monggol TV",
+      "url": "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Nei Monggol TV",
+      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Nei Monggol TV 2 Mongolian Culture Channel",
+      "url": "http://1.24.190.98:10080/hls/40/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Nei Monggol TV 2 Mongolian Culture Channel",
+      "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
