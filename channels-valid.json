@@ -1,5 +1,5 @@
 {
-  "update": "2026-12-25T05:40:00.971Z",
+  "update": "2026-12-26T05:35:20.130Z",
   "count": 51,
   "sources": 8,
   "channels": [
@@ -172,6 +172,13 @@
       "category": "cctv"
     },
     {
+      "name": "CETV-3",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+      "logo": "",
+      "group": "央视台",
+      "category": "cctv"
+    },
+    {
       "name": "CGTN",
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
       "logo": "",
@@ -193,6 +200,13 @@
       "category": "cctv"
     },
     {
+      "name": "CGTN",
+      "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
+      "logo": "",
+      "group": "央视台",
+      "category": "cctv"
+    },
+    {
       "name": "CGTN Documentary",
       "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
       "logo": "",
@@ -209,20 +223,6 @@
     {
       "name": "CGTN Spanish",
       "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CETV-3",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
-      "logo": "",
-      "group": "央视台",
-      "category": "cctv"
-    },
-    {
-      "name": "CGTN",
-      "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
       "logo": "",
       "group": "央视台",
       "category": "cctv"

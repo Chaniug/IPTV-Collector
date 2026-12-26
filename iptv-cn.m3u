@@ -463,6 +463,8 @@ http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="BeijingYouthRadio" tvg-name="Beijing Youth Radio" tvg-logo="" group-title="其他台",Beijing Youth Radio
 http://audiolive.rbc.cn:1935/live/am927/96K/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel" tvg-name="BRTV Kaku Childrens Channel" tvg-logo="" group-title="其他台",BRTV Kaku Childrens Channel
+http://221.120.140.115:8000/play/a01f
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel" tvg-name="BRTV Kaku Childrens Channel" tvg-logo="" group-title="其他台",BRTV Kaku Childrens Channel
 http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel" tvg-name="Chaozhou Public Channel" tvg-logo="" group-title="其他台",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
@@ -472,12 +474,20 @@ http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="FoshanNewsTV" tvg-name="Foshan News TV" tvg-logo="" group-title="其他台",Foshan News TV
 http://dslive.grtn.cn/fszh/sd/live.m3u8
+#EXTINF:-1 tvg-id="FujianChildrensChannel" tvg-name="Fujian Children's Channel" tvg-logo="" group-title="其他台",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel" tvg-name="Fujian Comprehensive Channel" tvg-logo="" group-title="其他台",Fujian Comprehensive Channel
 http://120.39.52.202:5140/福建综合
+#EXTINF:-1 tvg-id="FujianStraitsTV" tvg-name="Fujian Straits TV" tvg-logo="" group-title="其他台",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-id="GoldenEagleCartoon" tvg-name="Golden Eagle Cartoon" tvg-logo="" group-title="其他台",Golden Eagle Cartoon
 http://1.24.190.98:10080/hls/51/index.m3u8
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel" tvg-name="Guangxi Variety & Travel Channel" tvg-logo="" group-title="其他台",Guangxi Variety & Travel Channel
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel" tvg-name="Harbin Comprehensive News Channel" tvg-logo="" group-title="其他台",Harbin Comprehensive News Channel
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+#EXTINF:-1 tvg-id="HarbinMovieChannel" tvg-name="Harbin Movie Channel" tvg-logo="" group-title="其他台",Harbin Movie Channel
+http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="JiangxiChildrensChannel" tvg-name="Jiangxi Children's Channel" tvg-logo="" group-title="其他台",Jiangxi Children's Channel
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8
 #EXTINF:-1 tvg-id="JiangxiCityChannel" tvg-name="Jiangxi City Channel" tvg-logo="" group-title="其他台",Jiangxi City Channel
@@ -518,4 +528,12 @@ http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 http://1.24.190.98:10080/hls/40/index.m3u8
 #EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" tvg-logo="" group-title="其他台",Nei Monggol TV 2 Mongolian Culture Channel
 http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
+#EXTINF:-1 tvg-id="QinghaiTV" tvg-name="Qinghai TV" tvg-logo="" group-title="其他台",Qinghai TV
+https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
+#EXTINF:-1 tvg-id="QTV-1" tvg-name="QTV-1" tvg-logo="" group-title="其他台",QTV-1
+http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="QTV-1" tvg-name="QTV-1" tvg-logo="" group-title="其他台",QTV-1
+http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
+#EXTINF:-1 tvg-id="QTV-2" tvg-name="QTV-2" tvg-logo="" group-title="其他台",QTV-2
+http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
 

@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-25T05:40:00.972Z",
-  "count": 256,
+  "update": "2026-12-26T05:35:20.131Z",
+  "count": 265,
   "sources": 8,
   "channels": [
     {
@@ -1601,6 +1601,13 @@
     },
     {
       "name": "BRTV Kaku Childrens Channel",
+      "url": "http://221.120.140.115:8000/play/a01f",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "BRTV Kaku Childrens Channel",
       "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
       "logo": "",
       "group": "其他台",
@@ -1635,8 +1642,22 @@
       "category": "other"
     },
     {
+      "name": "Fujian Children's Channel",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
       "name": "Fujian Comprehensive Channel",
       "url": "http://120.39.52.202:5140/福建综合",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Fujian Straits TV",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
@@ -1651,6 +1672,20 @@
     {
       "name": "Guangxi Variety & Travel Channel",
       "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Harbin Comprehensive News Channel",
+      "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Harbin Movie Channel",
+      "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
@@ -1791,6 +1826,34 @@
     {
       "name": "Nei Monggol TV 2 Mongolian Culture Channel",
       "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Qinghai TV",
+      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "QTV-1",
+      "url": "http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "QTV-1",
+      "url": "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "QTV-2",
+      "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
