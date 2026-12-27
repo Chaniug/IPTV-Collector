@@ -1,5 +1,5 @@
 {
-  "update": "2026-12-26T05:35:20.128Z",
+  "update": "2026-12-27T05:26:47.364Z",
   "count": 500,
   "sources": 8,
   "channels": [
@@ -1517,13 +1517,6 @@
     },
     {
       "name": "东方卫视",
-      "url": "https://stream1.freetv.fun/636d16f50c8d96b05c6c11994cc91e361e669419cee31b183d4568b76f288d08.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "东方卫视",
       "url": "https://stream1.freetv.fun/261a184cf001b57705eca5d12886ec0180c59d7d7d339eb0ec54d6666ada9926.m3u8",
       "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
       "group": "卫视台",
@@ -1678,13 +1671,6 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://stream1.freetv.fun/ee55f35b59b2e47b8393e801810cd995bf51e44add937ffab066b274ba8ba6c5.ctv",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "浙江卫视",
       "url": "https://stream1.freetv.fun/7e7c4c67d026f29472793965ebcafccd7b4be554aa140a7fc0895837cd3aa108.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
       "group": "卫视台",
@@ -1833,6 +1819,13 @@
     {
       "name": "西藏卫视",
       "url": "https://stream1.freetv.fun/340600ac4622671b6909983ae04b6c86b4c8c60544c6ffa981f022a4e78220b6.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531231110733151_44.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "西藏卫视",
+      "url": "https://stream1.freetv.fun/e580c189c012c47539786d49ca3f7980e8027b57f8b0aa35c8fdecea1aa502ac.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531231110733151_44.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -2265,13 +2258,6 @@
       "category": "movie"
     },
     {
-      "name": "chc动作电影",
-      "url": "https://stream1.freetv.fun/5865a3c8e41008b38a0bbfe282e3101af2c89bdca03f49018a473513c32c9093.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204146046493_74.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
       "name": "chc高清电影",
       "url": "https://stream1.freetv.fun/d29fd66e7bf6fd39dd8415881e53e5923278819822f6b12af92c980396bfb4ac.ctv",
       "logo": "https://epg.pw/media/images/channel/2026/02/26/large/20260226032425495400_69.jpg",
@@ -2280,14 +2266,14 @@
     },
     {
       "name": "广东影视高清",
-      "url": "https://stream1.freetv.fun/b9c5e3662009b09da2855287e88635ca7e0ea7513b166fe64d9d0fd18bef8899.ctv",
+      "url": "https://stream1.freetv.fun/6bebaac90570df001f0cdefe9391601e6d109033ab27618c4d82efb1eb7a88e4.ctv",
       "logo": "https://epg.pw/media/images/channel/2023/12/26/large/20231226205507462932_79.png",
       "group": "电影类",
       "category": "movie"
     },
     {
       "name": "广东影视高清",
-      "url": "https://stream1.freetv.fun/6bebaac90570df001f0cdefe9391601e6d109033ab27618c4d82efb1eb7a88e4.ctv",
+      "url": "https://stream1.freetv.fun/b9c5e3662009b09da2855287e88635ca7e0ea7513b166fe64d9d0fd18bef8899.ctv",
       "logo": "https://epg.pw/media/images/channel/2023/12/26/large/20231226205507462932_79.png",
       "group": "电影类",
       "category": "movie"
@@ -3499,6 +3485,20 @@
     {
       "name": "QTV-2",
       "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "QTV-3",
+      "url": "http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "QTV-3",
+      "url": "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
