@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-27T05:26:47.366Z",
-  "count": 50,
+  "update": "2026-12-28T05:55:22.717Z",
+  "count": 51,
   "sources": 8,
   "channels": [
     {
@@ -20,6 +20,13 @@
     {
       "name": "CCTV-1",
       "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+      "logo": "",
+      "group": "央视台",
+      "category": "cctv"
+    },
+    {
+      "name": "CCTV-1",
+      "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
       "logo": "",
       "group": "央视台",
       "category": "cctv"
