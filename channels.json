@@ -1,5 +1,5 @@
 {
-  "update": "2026-12-28T05:55:22.716Z",
+  "update": "2026-12-29T06:54:00.480Z",
   "count": 500,
   "sources": 8,
   "channels": [
@@ -1272,6 +1272,13 @@
     },
     {
       "name": "北京卫视",
+      "url": "https://stream1.freetv.fun/0a920e1e3bcd96a5d5a45d7094b38ad2bd1caae452c364e0f780b976f450a1f6.ctv",
+      "logo": "https://epg.pw/media/images/channel/2024/10/29/large/20241029101351559578_45.png",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "北京卫视",
       "url": "https://stream1.freetv.fun/ca3e90ee1455c67b3bb0a5300a32f180a3f2c75395d9f2b0979794181f3972c9.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/10/29/large/20241029101351559578_45.png",
       "group": "卫视台",
@@ -1294,6 +1301,13 @@
     {
       "name": "吉林卫视",
       "url": "https://stream1.freetv.fun/f845c6ed628a3f947bccdcffba4f8384f1d72236bebee05710123de7850c62b7.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2024/07/28/large/20240728163659540434_96.png",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "吉林卫视",
+      "url": "https://stream1.freetv.fun/f60559ff6312c1abdb5eedf1a7ff7912163336297eb6de0879410f13e1160914.ctv",
       "logo": "https://epg.pw/media/images/channel/2024/07/28/large/20240728163659540434_96.png",
       "group": "卫视台",
       "category": "satellite"
@@ -1349,7 +1363,7 @@
     },
     {
       "name": "天津卫视",
-      "url": "https://stream1.freetv.fun/463ce56e18ad6622b86e0f74226f34eb71672dd9d4f641b9d54ad5217eb2febf.m3u8",
+      "url": "https://stream1.freetv.fun/e7bc8916d500f0d6e0818c0a3fb5dfc4658e8245bc79e4c4cf35ac9dab436fec.ctv",
       "logo": "https://epg.pw/media/images/channel/2026/02/26/large/20260226025419139967_11.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1383,15 +1397,15 @@
       "category": "satellite"
     },
     {
-      "name": "宁夏卫视",
-      "url": "https://stream1.freetv.fun/cc16a0fe49219a8e892e4ac0a89d626d09f0c5af7cd94198648427aca9719943.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531153504056322_25.jpg",
+      "name": "安徽卫视",
+      "url": "https://stream1.freetv.fun/07718018263ac1863cb287150c833c6979c6343eda32be6ab5b39b2eb0ff2447.ctv",
+      "logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719113027191823_22.jpg",
       "group": "卫视台",
       "category": "satellite"
     },
     {
       "name": "宁夏卫视",
-      "url": "https://stream1.freetv.fun/9be1a78f9835a94af3bb51243adbd6a6ce85955078f29644e0a6cd75fac5fdbd.m3u8",
+      "url": "https://stream1.freetv.fun/cc16a0fe49219a8e892e4ac0a89d626d09f0c5af7cd94198648427aca9719943.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531153504056322_25.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1432,20 +1446,6 @@
       "category": "satellite"
     },
     {
-      "name": "广东卫视高清",
-      "url": "https://stream1.freetv.fun/1f3a9d078faf4fcdd27d3a86b95f13bcad63b6a82f9497c478cb30b1efb76be3.ctv",
-      "logo": "https://epg.pw/media/images/channel/2023/12/26/large/20231226204115695252_96.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "广东卫视高清",
-      "url": "https://stream1.freetv.fun/171a7a51c9de334f1b476b4700d1cb9a1ab7081c4b59c75a849b8ac1270ad3f8.ctv",
-      "logo": "https://epg.pw/media/images/channel/2023/12/26/large/20231226204115695252_96.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
       "name": "广东卫视",
       "url": "https://stream1.freetv.fun/35d69370277974d93c25234f93ee11be5e60b27de469ab4e148287c18c04f52f.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/01/11/large/20240111225144968877_94.png",
@@ -1456,6 +1456,20 @@
       "name": "广东卫视",
       "url": "https://stream1.freetv.fun/cee5cfaf0047e43df21ed1d00f03bcd3398f730317feabca730b45edfcb9d3bb.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/01/11/large/20240111225144968877_94.png",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "广东卫视高清",
+      "url": "https://stream1.freetv.fun/1f3a9d078faf4fcdd27d3a86b95f13bcad63b6a82f9497c478cb30b1efb76be3.ctv",
+      "logo": "https://epg.pw/media/images/channel/2023/12/26/large/20231226204115695252_96.png",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "广东卫视高清",
+      "url": "https://stream1.freetv.fun/171a7a51c9de334f1b476b4700d1cb9a1ab7081c4b59c75a849b8ac1270ad3f8.ctv",
+      "logo": "https://epg.pw/media/images/channel/2023/12/26/large/20231226204115695252_96.png",
       "group": "卫视台",
       "category": "satellite"
     },
@@ -1504,6 +1518,13 @@
     {
       "name": "东方卫视",
       "url": "https://stream1.freetv.fun/f46dc4f2d00b02ac6fa95f72948cd951fa1d855920cab31e2bf7815953198730.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "东方卫视",
+      "url": "https://stream1.freetv.fun/636d16f50c8d96b05c6c11994cc91e361e669419cee31b183d4568b76f288d08.ctv",
       "logo": "https://epg.pw/media/images/channel/2023/06/05/large/20230605010227137581_33.jpg",
       "group": "卫视台",
       "category": "satellite"
@@ -1665,6 +1686,13 @@
     {
       "name": "浙江卫视",
       "url": "https://stream1.freetv.fun/9ebdbc5db7d43b65191be077c334782f50c82ebd5c27d4a37116f8d7f036e6ac.ctv",
+      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://stream1.freetv.fun/34fc3266d2d9c1ade142379c5fea00099374808c93233d10c47a397847ef4ef1.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311112431672505_47.png",
       "group": "卫视台",
       "category": "satellite"
@@ -1881,13 +1909,6 @@
     },
     {
       "name": "陕西卫视",
-      "url": "https://stream1.freetv.fun/98137d0ff9dd475c57549627bb1e3ad9cb730758a539b72f85966f0735b4f151.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "陕西卫视",
       "url": "https://stream1.freetv.fun/4503729b5f4ee230f90e9e982984e8af1d1b2b8748b935224b51c60f58c8890a.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg",
       "group": "卫视台",
@@ -1979,6 +2000,13 @@
     },
     {
       "name": "黑龙江卫视",
+      "url": "https://stream1.freetv.fun/15aefa6c1cecc2201a0ddbf7d0854e81e06aa6e3d5bf6e7bdf3114c4b4fbdd8f.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531154335673922_21.jpg",
+      "group": "卫视台",
+      "category": "satellite"
+    },
+    {
+      "name": "黑龙江卫视",
       "url": "https://stream1.freetv.fun/8cd16038f16bfc0dca7a3786e0332da84a2420e19a899dcfa14fd350160bb388.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531154335673922_21.jpg",
       "group": "卫视台",
@@ -1990,6 +2018,13 @@
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531154335673922_21.jpg",
       "group": "卫视台",
       "category": "satellite"
+    },
+    {
+      "name": "睛彩篮球「移动」",
+      "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989",
+      "logo": "https://iptv.yang-1989.xyz/logo/睛彩篮球.webp",
+      "group": "体育类",
+      "category": "sports"
     },
     {
       "name": "五星体育",
@@ -2062,13 +2097,6 @@
       "category": "sports"
     },
     {
-      "name": "睛彩篮球「移动」",
-      "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989",
-      "logo": "https://iptv.yang-1989.xyz/logo/睛彩篮球.webp",
-      "group": "体育类",
-      "category": "sports"
-    },
-    {
       "name": "cctv5体育",
       "url": "https://stream1.freetv.fun/c22ac7f68ee7fb962827055c11b3db052bae7bb67d475b7fa3766cd6cb239692.ctv",
       "logo": "https://epg.pw/media/images/channel/2026/06/20/large/20260620062513574080_73.jpg",
@@ -2137,6 +2165,41 @@
       "logo": "https://epg.pw/media/images/channel/2024/01/14/large/20240114130358843013_66.png",
       "group": "体育类",
       "category": "sports"
+    },
+    {
+      "name": "电影•1「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/20289754",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "电影•2「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/24983280",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "电影•3「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/24396428",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "恐怖电影「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/23419131",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "止戈电影「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/19863777",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "电影类",
+      "category": "movie"
     },
     {
       "name": "万州影视",
@@ -2230,37 +2293,16 @@
       "category": "movie"
     },
     {
-      "name": "电影•1「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/20289754",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "name": "chc动作电影",
+      "url": "https://stream1.freetv.fun/a9e49885cb3e631c34781283c45119db7bc5431c547d78b748880c9f3952fc04.ctv",
+      "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204146046493_74.png",
       "group": "电影类",
       "category": "movie"
     },
     {
-      "name": "电影•2「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/24983280",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "电影•3「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/24396428",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "恐怖电影「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/23419131",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "电影类",
-      "category": "movie"
-    },
-    {
-      "name": "止戈电影「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/19863777",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "name": "chc家庭影院",
+      "url": "https://stream1.freetv.fun/30e7efa4c034e24a10a61bfba3c71da9adb551d98446fb0256065bda01ba90e1.ctv",
+      "logo": "https://epg.pw/media/images/channel/2023/07/20/large/20230720204118595367_23.png",
       "group": "电影类",
       "category": "movie"
     },
@@ -2268,6 +2310,13 @@
       "name": "chc高清电影",
       "url": "https://stream1.freetv.fun/d29fd66e7bf6fd39dd8415881e53e5923278819822f6b12af92c980396bfb4ac.ctv",
       "logo": "https://epg.pw/media/images/channel/2026/02/26/large/20260226032425495400_69.jpg",
+      "group": "电影类",
+      "category": "movie"
+    },
+    {
+      "name": "广东影视",
+      "url": "https://stream1.freetv.fun/befb766cccc3f4aea99c123080b37aaadd09e409aaad63a496f1e970d7ecfcfd.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2024/01/14/large/20240114130217262909_90.png",
       "group": "电影类",
       "category": "movie"
     },
@@ -2594,6 +2643,13 @@
       "category": "news"
     },
     {
+      "name": "南京新闻综合",
+      "url": "https://stream1.freetv.fun/5b4b16310f8c33dd6977992d1d1fa402cff0c85f10d68bbfc4e0415e95a74492.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150344913095_13.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
       "name": "辉南新闻综合",
       "url": "https://stream1.freetv.fun/4999ec1f17e1d02536cd56f03e18d8c71c70d4a64864dee94b942f6343f1ad17.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150344913095_13.jpg",
@@ -2895,11 +2951,53 @@
       "category": "news"
     },
     {
-      "name": "长沙新闻",
-      "url": "https://stream1.freetv.fun/b3a879d4107185f9d853b136307de8dafcd8934abab2e825db4bcb8903a8aa46.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530223441906867_43.jpg",
-      "group": "新闻类",
-      "category": "news"
+      "name": "动漫•1「解说」",
+      "url": "https://cdn.ttvb.eu.org/huya/19757963",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "茶啊二中「动画」",
+      "url": "https://cdn.ttvb.eu.org/huya/11213191",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "哆啦A梦「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11601963",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "航海王「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/16913382",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "七龙珠「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11601966",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "猫和老鼠「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11352879",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "中华小当家「动漫」",
+      "url": "https://cdn.ttvb.eu.org/huya/11342413",
+      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
+      "group": "卡通类",
+      "category": "cartoon"
     },
     {
       "name": "优漫卡通",
@@ -2993,55 +3091,6 @@
       "category": "cartoon"
     },
     {
-      "name": "动漫•1「解说」",
-      "url": "https://cdn.ttvb.eu.org/huya/19757963",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "茶啊二中「动画」",
-      "url": "https://cdn.ttvb.eu.org/huya/11213191",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "哆啦A梦「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11601963",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "航海王「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/16913382",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "七龙珠「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11601966",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "猫和老鼠「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11352879",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "中华小当家「动漫」",
-      "url": "https://cdn.ttvb.eu.org/huya/11342413",
-      "logo": "https://epg.yang-1989.xyz/logo/虎牙.png",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
       "name": "广东少儿高清",
       "url": "https://stream1.freetv.fun/0a9adf8040861189e4fdc73c35c5ab91453a85d05d1c7f13f4faea36f6671840.ctv",
       "logo": "https://epg.pw/media/images/channel/2023/12/26/large/20231226205555048307_40.png",
@@ -3064,6 +3113,13 @@
     },
     {
       "name": "金鹰卡通",
+      "url": "https://stream1.freetv.fun/ed9479fae0bb879ac3e59c7480d35e1c0400c77f234e1c7b01ea2a84c2ec1246.ctv",
+      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060714767131_10.jpg",
+      "group": "卡通类",
+      "category": "cartoon"
+    },
+    {
+      "name": "金鹰卡通",
       "url": "https://stream1.freetv.fun/d20d03fc60ad339d49e1d54e4379efc257a119c0a7ac7ab767e40d1823d7f89c.m3u8",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060714767131_10.jpg",
       "group": "卡通类",
@@ -3079,13 +3135,6 @@
     {
       "name": "金鹰卡通",
       "url": "https://stream1.freetv.fun/33c44b3d14a45ab0fbe06d98b6608a0067dd068ebb6bd8e4a931cb2e600f8548.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060714767131_10.jpg",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "金鹰卡通",
-      "url": "https://stream1.freetv.fun/1c8b5cf46200851398c52c4355d49b4ef49fab78c2a0f0c0b69d1669f4792080.m3u8",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060714767131_10.jpg",
       "group": "卡通类",
       "category": "cartoon"
@@ -3450,55 +3499,6 @@
     {
       "name": "Nei Monggol TV",
       "url": "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Nei Monggol TV",
-      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Nei Monggol TV 2 Mongolian Culture Channel",
-      "url": "http://1.24.190.98:10080/hls/40/index.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Nei Monggol TV 2 Mongolian Culture Channel",
-      "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Qianjiang Channel",
-      "url": "rtmp://splay-qukan.cztv.com/live/1792059352668052?auth_key=1886667371-a351173879224e5fbbb4412bf9f96eff-0-de13c2186941a507a27a3438213d2169",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Qinghai TV",
-      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "QTV-1",
-      "url": "http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "QTV-1",
-      "url": "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
