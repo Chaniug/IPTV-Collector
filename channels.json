@@ -1,5 +1,5 @@
 {
-  "update": "2026-12-30T05:57:21.608Z",
+  "update": "2026-12-31T05:58:18.805Z",
   "count": 500,
   "sources": 8,
   "channels": [
@@ -1363,13 +1363,6 @@
     },
     {
       "name": "天津卫视",
-      "url": "https://stream1.freetv.fun/12bd529a4a4c275fc29906844719e95cac5107e284e27b33671bcf2f3c0a0ee6.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2026/02/26/large/20260226025419139967_11.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "天津卫视",
       "url": "https://stream1.freetv.fun/e7bc8916d500f0d6e0818c0a3fb5dfc4658e8245bc79e4c4cf35ac9dab436fec.ctv",
       "logo": "https://epg.pw/media/images/channel/2026/02/26/large/20260226025419139967_11.jpg",
       "group": "卫视台",
@@ -1643,13 +1636,6 @@
     },
     {
       "name": "河南卫视",
-      "url": "https://stream1.freetv.fun/7331faf4032e9de329e2c041cd9fa6f95fad0683ef1937a7bbbb76322856b9eb.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "河南卫视",
       "url": "https://stream1.freetv.fun/cae48024728a173bd9ced7f377e7e520da7a8df590a26a325e46e79d9b7b21e2.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530233814283449_10.jpg",
       "group": "卫视台",
@@ -1909,13 +1895,6 @@
     },
     {
       "name": "重庆卫视",
-      "url": "https://stream1.freetv.fun/f086c767304aa159b2fabd7242210345a74838560a7016e8b06b107a024682e5.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311111314058451_54.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "重庆卫视",
       "url": "https://stream1.freetv.fun/8c7867b380238a3f6091488e9a24c0488d55deb52405d24e833e887a4cced66e.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311111314058451_54.png",
       "group": "卫视台",
@@ -1925,13 +1904,6 @@
       "name": "重庆卫视",
       "url": "https://stream1.freetv.fun/7f3a59afb14a9ad8ab6d0346b3fa16ca2c60cfde62e23b7db0e62d1053979d8c.m3u8",
       "logo": "https://epg.pw/media/images/channel/2024/03/11/large/20240311111314058451_54.png",
-      "group": "卫视台",
-      "category": "satellite"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "https://stream1.freetv.fun/98137d0ff9dd475c57549627bb1e3ad9cb730758a539b72f85966f0735b4f151.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg",
       "group": "卫视台",
       "category": "satellite"
     },
@@ -2728,6 +2700,13 @@
     },
     {
       "name": "太谷新闻综合",
+      "url": "https://stream1.freetv.fun/8f602122de2f42aa4be17046a365eaf5c63229adc490509a1b8f0037e6444359.m3u8",
+      "logo": "https://epg.pw/media/images/channel/2022/10/23/large/20221023010857799299_19.jpg",
+      "group": "新闻类",
+      "category": "news"
+    },
+    {
+      "name": "太谷新闻综合",
       "url": "https://stream1.freetv.fun/63a19973d726fe3a5047df542074d4f01d156e4756dfc656240239aee1433dc1.m3u8",
       "logo": "https://epg.pw/media/images/channel/2022/10/23/large/20221023010857799299_19.jpg",
       "group": "新闻类",
@@ -2986,13 +2965,6 @@
       "category": "news"
     },
     {
-      "name": "长沙新闻",
-      "url": "https://stream1.freetv.fun/aa8700c379cf79e4c6925a841198566bc104ab7497744d9e10944c2fead8721b.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2022/05/30/large/20220530223441906867_43.jpg",
-      "group": "新闻类",
-      "category": "news"
-    },
-    {
       "name": "优漫卡通",
       "url": "http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8",
       "logo": "",
@@ -3184,13 +3156,6 @@
     {
       "name": "金鹰卡通",
       "url": "https://stream1.freetv.fun/321f73ad28440de1629cd54e028c9355b2cb709eb8b30b90e4d0f3d5b41b0c4e.m3u8",
-      "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060714767131_10.jpg",
-      "group": "卡通类",
-      "category": "cartoon"
-    },
-    {
-      "name": "金鹰卡通",
-      "url": "https://stream1.freetv.fun/1c8b5cf46200851398c52c4355d49b4ef49fab78c2a0f0c0b69d1669f4792080.m3u8",
       "logo": "https://epg.pw/media/images/channel/2025/01/28/large/20250128060714767131_10.jpg",
       "group": "卡通类",
       "category": "cartoon"
@@ -3499,6 +3464,41 @@
     {
       "name": "Jilin Rural Channel",
       "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Jingmen Comprehensive News Channel",
+      "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Kangba TV",
+      "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Lanzhou Comprehensive News Channel",
+      "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Lanzhou Culture & Tourism Channel",
+      "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+      "logo": "",
+      "group": "其他台",
+      "category": "other"
+    },
+    {
+      "name": "Liangshan TV",
+      "url": "http://118.122.2.29:9999/hls/47/index.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
