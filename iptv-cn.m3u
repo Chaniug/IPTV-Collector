@@ -504,16 +504,4 @@ https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/i
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
 #EXTINF:-1 tvg-id="JilinMovieChannel" tvg-name="Jilin Movie Channel" tvg-logo="" group-title="其他台",Jilin Movie Channel
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
-#EXTINF:-1 tvg-id="JilinRuralChannel" tvg-name="Jilin Rural Channel" tvg-logo="" group-title="其他台",Jilin Rural Channel
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
-#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="" group-title="其他台",Jingmen Comprehensive News Channel
-https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
-#EXTINF:-1 tvg-id="KangbaTV" tvg-name="Kangba TV" tvg-logo="" group-title="其他台",Kangba TV
-http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel" tvg-name="Lanzhou Comprehensive News Channel" tvg-logo="" group-title="其他台",Lanzhou Comprehensive News Channel
-https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
-#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel" tvg-name="Lanzhou Culture & Tourism Channel" tvg-logo="" group-title="其他台",Lanzhou Culture & Tourism Channel
-https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
-#EXTINF:-1 tvg-id="LiangshanTV" tvg-name="Liangshan TV" tvg-logo="" group-title="其他台",Liangshan TV
-http://118.122.2.29:9999/hls/47/index.m3u8
 

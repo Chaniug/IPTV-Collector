@@ -1,6 +1,6 @@
 {
-  "update": "2026-12-31T05:58:18.807Z",
-  "count": 255,
+  "update": "2027-01-01T06:27:10.768Z",
+  "count": 249,
   "sources": 8,
   "channels": [
     {
@@ -1742,48 +1742,6 @@
     {
       "name": "Jilin Movie Channel",
       "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Jilin Rural Channel",
-      "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Jingmen Comprehensive News Channel",
-      "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Kangba TV",
-      "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Lanzhou Comprehensive News Channel",
-      "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Lanzhou Culture & Tourism Channel",
-      "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-      "logo": "",
-      "group": "其他台",
-      "category": "other"
-    },
-    {
-      "name": "Liangshan TV",
-      "url": "http://118.122.2.29:9999/hls/47/index.m3u8",
       "logo": "",
       "group": "其他台",
       "category": "other"
